@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Branches & Student Hubs | SkillNestra</title>
+    <meta name="description" content="Explore SkillNestra's global student campus hubs and branches in San Francisco, London, Bengaluru, Tokyo, Berlin, and Sydney.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark branches-page">
+
+    <!-- TOP NAVIGATION BAR -->
+    <nav class="top-nav">
+        <a href="index.html" class="logo">
+            <span class="logo-mark">S</span>
+            <span>Skill<span>Nestra</span></span>
+        </a>
+
+        <div class="nav-right">
+            <button class="theme-btn" id="themeButton" type="button" aria-label="Change theme">
+                ☾
+            </button>
+            <a href="index.html" class="back-link">
+                ← Back to Home
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <main class="branches-main">
+        <section class="branches-hero">
+            <span class="small-tag">WORLDWIDE STUDENT NETWORK</span>
+            <h1>Our Global <span>Campus Hubs & Branches</span></h1>
+            <p>Connect with local student learning communities, attend in-person hackathons, and collaborate at SkillNestra branch hubs across 6 major global cities.</p>
+        </section>
+
+        <!-- STATS BANNER -->
+        <section class="hub-stats-banner">
+            <div class="hub-stat">
+                <h3>6</h3>
+                <p>Global City Hubs</p>
+            </div>
+            <div class="hub-stat">
+                <h3>120+</h3>
+                <p>Partner Universities</p>
+            </div>
+            <div class="hub-stat">
+                <h3>58,000+</h3>
+                <p>Active Student Members</p>
+            </div>
+            <div class="hub-stat">
+                <h3>350+</h3>
+                <p>Monthly Campus Meetups</p>
+            </div>
+        </section>
+
+        <!-- BRANCH CARDS GRID -->
+        <section class="branches-section">
+            <div class="branches-grid">
+
+                <!-- 1. SAN FRANCISCO -->
+                <article class="branch-card">
+                    <div class="branch-header">
+                        <div class="branch-flag">🇺🇸</div>
+                        <div>
+                            <h3>San Francisco Tech Hub</h3>
+                            <p class="branch-location">California, USA</p>
+                        </div>
+                        <span class="member-count">14,200 Members</span>
+                    </div>
+                    <p class="branch-desc">Home to our primary developer community. Focuses on AI & Machine Learning research, Web3 innovation, and startup co-working nights.</p>
+                    <div class="branch-details">
+                        <span>📍 450 Mission St, San Francisco</span>
+                        <span>📅 Weekly AI & Coding Meetups</span>
+                    </div>
+                    <button class="join-hub-btn" onclick="openBranchModal('San Francisco Tech Hub', 'USA')">Join Local Hub →</button>
+                </article>
+
+                <!-- 2. LONDON -->
+                <article class="branch-card">
+                    <div class="branch-header">
+                        <div class="branch-flag">🇬🇧</div>
+                        <div>
+                            <h3>London Innovation Hub</h3>
+                            <p class="branch-location">London, UK</p>
+                        </div>
+                        <span class="member-count">9,800 Members</span>
+                    </div>
+                    <p class="branch-desc">Connecting student developers across Oxford, Cambridge, and Imperial College. Focuses on UI/UX product design, Fintech, and Data Science.</p>
+                    <div class="branch-details">
+                        <span>📍 Tech City, Shoreditch, London</span>
+                        <span>📅 Bi-weekly Design Sprints</span>
+                    </div>
+                    <button class="join-hub-btn" onclick="openBranchModal('London Innovation Hub', 'UK')">Join Local Hub →</button>
+                </article>
+
+                <!-- 3. BENGALURU -->
+                <article class="branch-card">
+                    <div class="branch-header">
+                        <div class="branch-flag">🇮🇳</div>
+                        <div>
+                            <h3>Bengaluru Student Hub</h3>
+                            <p class="branch-location">Karnataka, India</p>
+                        </div>
+                        <span class="member-count">18,500 Members</span>
+                    </div>
+                    <p class="branch-desc">Our largest Asian hub with active peer learning circles across Full Stack Web Development, Python DSA, and Cloud Infrastructure.</p>
+                    <div class="branch-details">
+                        <span>📍 Indiranagar Tech Corridor, Bengaluru</span>
+                        <span>📅 Weekend 24h Hackathons</span>
+                    </div>
+                    <button class="join-hub-btn" onclick="openBranchModal('Bengaluru Student Hub', 'India')">Join Local Hub →</button>
+                </article>
+
+                <!-- 4. TOKYO -->
+                <article class="branch-card">
+                    <div class="branch-header">
+                        <div class="branch-flag">🇯🇵</div>
+                        <div>
+                            <h3>Tokyo Campus Hub</h3>
+                            <p class="branch-location">Tokyo, Japan</p>
+                        </div>
+                        <span class="member-count">6,400 Members</span>
+                    </div>
+                    <p class="branch-desc">Specializing in Mobile App Development, Game Design, Robotics, and English-Japanese peer language exchanges.</p>
+                    <div class="branch-details">
+                        <span>📍 Shibuya Innovation Center, Tokyo</span>
+                        <span>📅 Weekly Language & Code Exchange</span>
+                    </div>
+                    <button class="join-hub-btn" onclick="openBranchModal('Tokyo Campus Hub', 'Japan')">Join Local Hub →</button>
+                </article>
+
+                <!-- 5. BERLIN -->
+                <article class="branch-card">
+                    <div class="branch-header">
+                        <div class="branch-flag">🇩🇪</div>
+                        <div>
+                            <h3>Berlin Creative Hub</h3>
+                            <p class="branch-location">Berlin, Germany</p>
+                        </div>
+                        <span class="member-count">5,900 Members</span>
+                    </div>
+                    <p class="branch-desc">A vibrant space for open-source engineering, digital art, UI design systems, and privacy-first tech development.</p>
+                    <div class="branch-details">
+                        <span>📍 Alexanderplatz Campus, Berlin</span>
+                        <span>📅 Monthly Open Source Labs</span>
+                    </div>
+                    <button class="join-hub-btn" onclick="openBranchModal('Berlin Creative Hub', 'Germany')">Join Local Hub →</button>
+                </article>
+
+                <!-- 6. SYDNEY -->
+                <article class="branch-card">
+                    <div class="branch-header">
+                        <div class="branch-flag">🇦🇺</div>
+                        <div>
+                            <h3>Sydney Learning Hub</h3>
+                            <p class="branch-location">NSW, Australia</p>
+                        </div>
+                        <span class="member-count">4,800 Members</span>
+                    </div>
+                    <p class="branch-desc">Bringing together students from USYD and UNSW for collaborative project building, Cloud DevOps, and peer mentorship.</p>
+                    <div class="branch-details">
+                        <span>📍 Barangaroo Tech Quarter, Sydney</span>
+                        <span>📅 Bi-weekly Career Workshops</span>
+                    </div>
+                    <button class="join-hub-btn" onclick="openBranchModal('Sydney Learning Hub', 'Australia')">Join Local Hub →</button>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- JOIN BRANCH MODAL -->
+    <div id="branchModal" class="help-modal-overlay" aria-hidden="true">
+        <div class="help-modal-card">
+            <div class="modal-badge-icon">🌐</div>
+            <h2 id="branchHubTitle">Join Branch Hub</h2>
+            <p class="modal-message" id="branchHubDesc">
+                You are about to join the local student community.
+            </p>
+            <div class="modal-actions">
+                <button type="button" id="closeBranchModal" class="btn btn-primary">
+                    Join Hub Community 🚀
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

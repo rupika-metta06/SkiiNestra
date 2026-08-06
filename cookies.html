@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie Policy | SkillNestra</title>
+    <meta name="description" content="SkillNestra Cookie Policy - Learn how essential, functional, and analytics cookies are used to enhance your experience.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark policy-page">
+
+    <!-- TOP NAVIGATION BAR -->
+    <nav class="top-nav">
+        <a href="index.html" class="logo">
+            <span class="logo-mark">S</span>
+            <span>Skill<span>Nestra</span></span>
+        </a>
+
+        <div class="nav-right">
+            <button class="theme-btn" id="themeButton" type="button" aria-label="Change theme">
+                ☾
+            </button>
+            <a href="index.html" class="back-link">
+                ← Back to Home
+            </a>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTAINER -->
+    <main class="policy-main">
+        <section class="policy-hero">
+            <span class="small-tag">COOKIE PREFERENCES</span>
+            <h1>Cookie <span>Policy</span></h1>
+            <p>Last updated: August 6, 2026. Manage your cookie settings and learn how we use cookies.</p>
+        </section>
+
+        <!-- COOKIE PREFERENCES MANAGER -->
+        <div class="cookie-manager-card" style="background: var(--card); border: 1.5px solid var(--primary); border-radius: 24px; padding: 36px; margin-bottom: 40px; box-shadow: var(--shadow);">
+            <h2 style="font-family: 'Outfit', sans-serif; font-size: 22px; font-weight: 800; color: var(--text); margin-bottom: 12px;">Cookie Preferences Manager</h2>
+            <p style="font-size: 14px; color: var(--text-light); margin-bottom: 24px;">Customize your cookie preferences below. Essential cookies are required for core features like light/dark mode and profile saving.</p>
+
+            <form id="cookieForm" style="display: flex; flex-direction: column; gap: 20px;">
+                <!-- Essential Cookies -->
+                <div class="cookie-option-row" style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 16px; border-bottom: 1px solid var(--border);">
+                    <div>
+                        <strong style="font-size: 16px; color: var(--text);">Essential & Session Cookies</strong>
+                        <p style="font-size: 13px; color: var(--text-light); margin-top: 4px;">Required for security, theme preferences (Dark/Light mode), and local profile storage.</p>
+                    </div>
+                    <span style="font-size: 12px; font-weight: 700; color: var(--accent-emerald); background: rgba(16, 185, 129, 0.1); padding: 6px 12px; border-radius: 10px;">Always Active</span>
+                </div>
+
+                <!-- Functional Cookies -->
+                <div class="cookie-option-row" style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 16px; border-bottom: 1px solid var(--border);">
+                    <div>
+                        <strong style="font-size: 16px; color: var(--text);">Functional & Preference Cookies</strong>
+                        <p style="font-size: 13px; color: var(--text-light); margin-top: 4px;">Saves your skill search filters, category choices, and recruiter match preferences.</p>
+                    </div>
+                    <label class="switch" style="position: relative; display: inline-block; width: 44px; height: 24px;">
+                        <input type="checkbox" id="functionalCookieToggle" checked style="opacity: 0; width: 0; height: 0;">
+                        <span class="slider" style="position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: var(--primary); transition: .3s; border-radius: 24px;"></span>
+                    </label>
+                </div>
+
+                <!-- Analytics Cookies -->
+                <div class="cookie-option-row" style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 16px; border-bottom: 1px solid var(--border);">
+                    <div>
+                        <strong style="font-size: 16px; color: var(--text);">Performance & Analytics Cookies</strong>
+                        <p style="font-size: 13px; color: var(--text-light); margin-top: 4px;">Helps us analyze platform traffic anonymously to speed up page loads and improve features.</p>
+                    </div>
+                    <label class="switch" style="position: relative; display: inline-block; width: 44px; height: 24px;">
+                        <input type="checkbox" id="analyticsCookieToggle" checked style="opacity: 0; width: 0; height: 0;">
+                        <span class="slider" style="position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: var(--primary); transition: .3s; border-radius: 24px;"></span>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="padding: 14px; border-radius: 12px; font-weight: 700; width: 100%; margin-top: 10px;">Save Cookie Preferences 💾</button>
+            </form>
+        </div>
+
+        <div class="policy-card">
+            <article class="policy-content">
+                <section class="policy-block">
+                    <h2>1. What Are Cookies?</h2>
+                    <p>Cookies are small text files stored on your computer or mobile device when you visit websites. They help websites remember your device, preferences, and login state across browsing sessions.</p>
+                </section>
+
+                <section class="policy-block">
+                    <h2>2. How SkillNestra Uses Cookies</h2>
+                    <p>We use cookies to maintain security, optimize platform speed, save your dark/light theme choices, and ensure your SkillCoin balances load seamlessly without requiring re-authentication on every page.</p>
+                </section>
+
+                <section class="policy-block">
+                    <h2>3. Managing Browser Cookies</h2>
+                    <p>In addition to our Cookie Manager above, you can block or delete cookies directly through your web browser settings (Chrome, Firefox, Safari, Edge). Note that blocking essential cookies may affect theme toggles and saved profile features.</p>
+                </section>
+
+                <section class="policy-block">
+                    <h2>4. Questions & Support</h2>
+                    <p>Have questions about cookie usage? Reach out to our team via the <a href="help-center.html" style="color: var(--primary);">Help Center</a>.</p>
+                </section>
+            </article>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog & Insights | SkillNestra</title>
+    <meta name="description" content="Explore student success stories, skill exchange guides, internship tips, and learning insights on the SkillNestra Blog.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark blog-page">
+
+    <!-- TOP NAVIGATION BAR -->
+    <nav class="top-nav">
+        <a href="index.html" class="logo">
+            <span class="logo-mark">S</span>
+            <span>Skill<span>Nestra</span></span>
+        </a>
+
+        <div class="nav-right">
+            <button class="theme-btn" id="themeButton" type="button" aria-label="Change theme">
+                ☾
+            </button>
+            <a href="index.html" class="back-link">
+                ← Back to Home
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <main class="blog-main">
+        <section class="blog-hero">
+            <span class="small-tag">SKILLNESTRA BLOG</span>
+            <h1>Insights & <span>Learning Stories</span></h1>
+            <p>Tips, guides, and real student experiences on peer-to-peer mentorship, landing internships, and building high-impact tech skills.</p>
+
+            <!-- CATEGORY FILTER PILLS -->
+            <div class="blog-category-pills">
+                <button class="blog-pill active" data-blog-cat="all">All Articles</button>
+                <button class="blog-pill" data-blog-cat="exchange">Skill Exchange</button>
+                <button class="blog-pill" data-blog-cat="careers">Careers & Internships</button>
+                <button class="blog-pill" data-blog-cat="tips">Student Tips</button>
+                <button class="blog-pill" data-blog-cat="design">Design & Tech</button>
+            </div>
+        </section>
+
+        <!-- FEATURED ARTICLE -->
+        <section class="featured-post-section">
+            <article class="featured-post-card" data-blog-cat="exchange">
+                <div class="post-badge">FEATURED ARTICLE</div>
+                <h2>How to Swap Skills and Earn 10,000 SkillCoins in Your First Week</h2>
+                <p>Discover the secrets of setting up an attractive peer mentor profile, matching with motivated learners, and multiplying your SkillCoin balance through high-quality 1-on-1 sessions.</p>
+                <div class="post-meta">
+                    <span>✍️ By Priya Sundaram • Tech Mentor</span>
+                    <span>⏱️ 5 Min Read • Aug 4, 2026</span>
+                </div>
+            </article>
+        </section>
+
+        <!-- RECENT ARTICLES GRID -->
+        <section class="blog-grid-section">
+            <h2 class="section-title">Recent Articles</h2>
+            <div class="blog-grid">
+
+                <!-- Article 1 -->
+                <article class="blog-card" data-blog-cat="careers">
+                    <span class="blog-tag tag-careers">Careers</span>
+                    <h3>5 Essential Tips for Landing Top Tech Internships in 2026</h3>
+                    <p>Learn how peer project collaboration and real portfolio building give you an edge over standard college resumes when applying to companies like Google and Microsoft.</p>
+                    <div class="card-footer">
+                        <span>✍️ Rohan Verma</span>
+                        <span>⏱️ 4 Min Read</span>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="blog-card" data-blog-cat="exchange">
+                    <span class="blog-tag tag-exchange">Skill Exchange</span>
+                    <h3>From Peer Mentorship to Landing a Summer SE Role at Meta</h3>
+                    <p>Read Daniel's story of trading Python algorithm lessons for frontend web development reviews, leading to a full-time offer at Meta.</p>
+                    <div class="card-footer">
+                        <span>✍️ Daniel K.</span>
+                        <span>⏱️ 6 Min Read</span>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="blog-card" data-blog-cat="design">
+                    <span class="blog-tag tag-design">Design</span>
+                    <h3>Mastering Figma and UI/UX Design Through Student Collaboration</h3>
+                    <p>Why solo tutorials aren't enough: how practicing live wireframing feedback with fellow design students speeds up your learning curve 3x faster.</p>
+                    <div class="card-footer">
+                        <span>✍️ Ananya Sharma</span>
+                        <span>⏱️ 5 Min Read</span>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="blog-card" data-blog-cat="tips">
+                    <span class="blog-tag tag-tips">Student Tips</span>
+                    <h3>Building a High-Impact Project Portfolio Without Expensive Bootcamps</h3>
+                    <p>Skip the $10,000 bootcamps. Learn how to team up with peer developers and designers on SkillNestra to ship real, production-ready web apps.</p>
+                    <div class="card-footer">
+                        <span>✍️ Siddharth Nair</span>
+                        <span>⏱️ 7 Min Read</span>
+                    </div>
+                </article>
+
+                <!-- Article 5 -->
+                <article class="blog-card" data-blog-cat="tips">
+                    <span class="blog-tag tag-tips">Student Tips</span>
+                    <h3>Why Student-to-Student Learning is Outperforming Traditional Online Courses</h3>
+                    <p>Interactive accountability, real-time Q&A, and mutual teaching are revolutionizing how Gen-Z students acquire technical skills.</p>
+                    <div class="card-footer">
+                        <span>✍️ Elena Rostova</span>
+                        <span>⏱️ 4 Min Read</span>
+                    </div>
+                </article>
+
+                <!-- Article 6 -->
+                <article class="blog-card" data-blog-cat="design">
+                    <span class="blog-tag tag-design">Tech</span>
+                    <h3>Getting Started with Node.js Microservices and Cloud Infrastructure</h3>
+                    <p>A beginner-friendly guide written by student mentor Kavya Patel on deploying scalable backend services using AWS and Node.js.</p>
+                    <div class="card-footer">
+                        <span>✍️ Kavya Patel</span>
+                        <span>⏱️ 8 Min Read</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- NEWSLETTER CARD -->
+        <section class="blog-newsletter-section">
+            <div class="newsletter-card">
+                <h2>Subscribe to SkillNestra Weekly 📩</h2>
+                <p>Get the latest student skill guides, internship alerts, and community stories delivered straight to your inbox.</p>
+                <form id="blogNewsletterForm" class="newsletter-form">
+                    <input type="email" placeholder="Enter your student email..." required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

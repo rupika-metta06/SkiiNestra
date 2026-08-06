@@ -1,0 +1,3268 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>SkillNestra | Learn, Teach & Grow Together</title>
+
+<meta name="description"
+    content="SkillNestra is a student-to-student skill exchange platform where students teach, learn, earn SkillCoins, and grow together.">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+<!-- CSS File -->
+<link rel="stylesheet" href="style.css">
+
+<body class="dark">
+
+<!-- =====================================================
+     SKILLVERSE INTRO SPLASH & CIRCULAR PRELOADER SCREEN
+===================================================== -->
+<div id="skillverseSplash" class="skillverse-splash-overlay">
+    <div class="splash-content">
+        <!-- Glowing Logo Badge -->
+        <div class="splash-badge">
+            <span class="splash-logo-mark">S</span>
+            <span class="splash-tagline">WELCOME TO THE FUTURE OF LEARNING</span>
+        </div>
+
+        <!-- Main Title -->
+        <h1 class="splash-title">
+            Skill<span>Verse</span>
+        </h1>
+        <p class="splash-subtitle">Initializing Peer-to-Peer Student Exchange Portal...</p>
+
+        <!-- Circular Loader Widget -->
+        <div class="circular-loader-box">
+            <svg class="circular-svg" viewBox="0 0 160 160">
+                <defs>
+                    <linearGradient id="circleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#6366f1" />
+                        <stop offset="40%" stop-color="#a855f7" />
+                        <stop offset="75%" stop-color="#ec4899" />
+                        <stop offset="100%" stop-color="#06b6d4" />
+                    </linearGradient>
+                    <filter id="loaderGlow">
+                        <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#a855f7" flood-opacity="0.6"/>
+                    </filter>
+                </defs>
+                <!-- Background Ring -->
+                <circle class="circle-bg" cx="80" cy="80" r="70" />
+                <!-- Animated Progress Ring -->
+                <circle class="circle-progress" id="splashProgressCircle" cx="80" cy="80" r="70" />
+            </svg>
+
+            <!-- Center Counter / Orb -->
+            <div class="loader-center-orb">
+                <span class="loader-percent" id="splashPercent">0%</span>
+                <span class="loader-status">LOADING</span>
+            </div>
+        </div>
+
+        <!-- Interactive Skip Button -->
+        <button type="button" id="skipSplashBtn" class="splash-skip-btn">
+            Enter Portal →
+        </button>
+    </div>
+</div>
+
+<!-- Navigation Bar -->
+<header class="navbar" id="top">
+
+    <a href="#top" class="logo">
+
+        <span class="logo-mark">S</span>
+
+        <span>
+            Skill<span>Nestra</span>
+        </span>
+
+    </a>
+
+
+    <!-- Navigation Links with Dark Glassmorphic Dropdowns -->
+
+    <nav class="nav-links" id="navLinks">
+
+        <!-- ABOUT DROPDOWN -->
+        <div class="nav-dropdown">
+            <button class="dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+                About <span class="chevron">▾</span>
+            </button>
+            <div class="dropdown-menu">
+                <a href="#features" class="dropdown-item">
+                    <div class="item-icon">✨</div>
+                    <div class="item-text">
+                        <strong>Features</strong>
+                        <small>Explore core capabilities</small>
+                    </div>
+                    <span class="arrow">›</span>
+                </a>
+                <a href="#how-it-works" class="dropdown-item">
+                    <div class="item-icon">⚡</div>
+                    <div class="item-text">
+                        <strong>How It Works</strong>
+                        <small>Step by step learning guide</small>
+                    </div>
+                    <span class="arrow">›</span>
+                </a>
+                <a href="#stories" class="dropdown-item">
+                    <div class="item-icon">👥</div>
+                    <div class="item-text">
+                        <strong>Community</strong>
+                        <small>Student success stories</small>
+                    </div>
+                    <span class="arrow">›</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- COMPANY DROPDOWN -->
+        <div class="nav-dropdown">
+            <button class="dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+                Company <span class="chevron">▾</span>
+            </button>
+            <div class="dropdown-menu">
+                <a href="careers.html" class="dropdown-item">
+                    <div class="item-icon">💼</div>
+                    <div class="item-text">
+                        <strong>Careers</strong>
+                        <small>Join our growing team</small>
+                    </div>
+                    <span class="arrow">›</span>
+                </a>
+                <a href="team.html" class="dropdown-item">
+                    <div class="item-icon">🌟</div>
+                    <div class="item-text">
+                        <strong>Team</strong>
+                        <small>Meet the founders &amp; mentors</small>
+                    </div>
+                    <span class="arrow">›</span>
+                </a>
+                <a href="branches.html" class="dropdown-item">
+                    <div class="item-icon">🌐</div>
+                    <div class="item-text">
+                        <strong>Branches</strong>
+                        <small>Global student hubs</small>
+                    </div>
+                    <span class="arrow">›</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- RESOURCES DROPDOWN -->
+        <div class="nav-dropdown">
+            <button class="dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+                Resources <span class="chevron">▾</span>
+            </button>
+            <div class="dropdown-menu">
+                <a href="blog.html" class="dropdown-item">
+                    <div class="item-icon">📖</div>
+                    <div class="item-text">
+                        <strong>Blog</strong>
+                        <small>Learn &amp; get inspired</small>
+                    </div>
+                    <span class="arrow">›</span>
+                </a>
+                <a href="changelog.html" class="dropdown-item">
+                    <div class="item-icon">🥞</div>
+                    <div class="item-text">
+                        <strong>Changelog</strong>
+                        <small>Latest platform updates</small>
+                    </div>
+                    <span class="arrow">›</span>
+                </a>
+                <a href="#faq" class="dropdown-item">
+                    <div class="item-icon">❓</div>
+                    <div class="item-text">
+                        <strong>FAQ</strong>
+                        <small>Find instant answers</small>
+                    </div>
+                    <span class="arrow">›</span>
+                </a>
+                <a href="help-center.html" class="dropdown-item">
+                    <div class="item-icon">✉️</div>
+                    <div class="item-text">
+                        <strong>Contact</strong>
+                        <small>Get in touch with support</small>
+                    </div>
+                    <span class="arrow">›</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- LEGAL DROPDOWN -->
+        <div class="nav-dropdown">
+            <button class="dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+                Legal <span class="chevron">▾</span>
+            </button>
+            <div class="dropdown-menu">
+                <a href="privacy.html" class="dropdown-item">
+                    <div class="item-icon">🔒</div>
+                    <div class="item-text">
+                        <strong>Privacy Policy</strong>
+                        <small>How we protect your data</small>
+                    </div>
+                    <span class="arrow">›</span>
+                </a>
+                <a href="terms.html" class="dropdown-item">
+                    <div class="item-icon">📜</div>
+                    <div class="item-text">
+                        <strong>Terms of Service</strong>
+                        <small>Platform rules &amp; agreements</small>
+                    </div>
+                    <span class="arrow">›</span>
+                </a>
+                <a href="cookies.html" class="dropdown-item">
+                    <div class="item-icon">🍪</div>
+                    <div class="item-text">
+                        <strong>Cookie Policy</strong>
+                        <small>Cookie preferences &amp; usage</small>
+                    </div>
+                    <span class="arrow">›</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- PREMIUM PLANS DROPDOWN -->
+        <div class="nav-dropdown">
+            <button class="dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+                Premium Plans <span class="chevron">▾</span>
+            </button>
+            <div class="dropdown-menu">
+                <a href="#premium" class="dropdown-item">
+                    <div class="item-icon">💳</div>
+                    <div class="item-text">
+                        <strong>Premium Monthly</strong>
+                        <small>Pay month to month</small>
+                    </div>
+                    <span class="arrow">›</span>
+                </a>
+                <a href="#premium" class="dropdown-item featured-item">
+                    <div class="item-icon">👑</div>
+                    <div class="item-text">
+                        <strong>Premium 3 Months <span class="badge-rec">recommended</span></strong>
+                        <small>Best value for students</small>
+                    </div>
+                    <span class="arrow">›</span>
+                </a>
+                <a href="#premium" class="dropdown-item">
+                    <div class="item-icon">🚀</div>
+                    <div class="item-text">
+                        <strong>Premium Yearly</strong>
+                        <small>Save 40% annually</small>
+                    </div>
+                    <span class="arrow">›</span>
+                </a>
+            </div>
+        </div>
+
+    </nav>
+
+
+    <!-- Navigation Buttons -->
+
+    <div class="nav-actions">
+
+        <!-- Dark and Bright Mode -->
+
+        <button
+            class="theme-btn"
+            id="themeBtn"
+            aria-label="Change Theme">
+
+            ☾
+
+        </button>
+
+
+        <a href="get-started.html" class="login-link">
+
+            Log In
+
+        </a>
+
+
+        <a href="get-started.html" class="btn btn-small">
+
+            Get Started
+
+            <span>→</span>
+
+        </a>
+
+    </div>
+
+
+    <!-- Mobile Menu Button -->
+
+    <button
+        class="menu-btn"
+        id="menuBtn"
+        aria-label="Open Menu">
+
+        <i></i>
+
+        <i></i>
+
+        <i></i>
+
+    </button>
+
+</header>
+
+
+<main>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="hero-orb orb-one"></div>
+
+        <div class="hero-orb orb-two"></div>
+
+        <div class="hero-grid"></div>
+
+
+        <!-- Hero Text -->
+
+        <div class="hero-content reveal">
+
+            <div class="eyebrow">
+
+                <span class="pulse"></span>
+
+                INDIA'S STUDENT SKILL-EXCHANGE NETWORK
+
+            </div>
+
+
+            <h1>
+
+                Learn Skills.
+
+                <br>
+
+                <span>Teach Skills.</span>
+
+                <br>
+
+                Grow Together.
+
+            </h1>
+
+
+            <p>
+
+                SkillNestra connects students who want to learn with students
+                who can teach.
+
+                Exchange knowledge instead of money,
+                earn SkillCoins,
+                and build your future together.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <a href="get-started.html" class="btn btn-main">
+
+                    Start Your Skill Journey
+
+                    <span>→</span>
+
+                </a>
+
+
+                <a href="video.mp4" class="play-btn" onclick="openVideoModal(event)">
+
+                    <b>▶</b>
+
+                    See How It Works
+
+                </a>
+
+            </div>
+
+
+            <!-- Student Trust -->
+
+            <div class="trust-row">
+
+                <div class="avatars">
+
+                    <span>R</span>
+
+                    <span>A</span>
+
+                    <span>S</span>
+
+                    <span>K</span>
+
+                    <span>+</span>
+
+                </div>
+
+
+                <div>
+
+                    <strong>
+
+                        10,000+ Students
+
+                    </strong>
+
+                    <small>
+
+                        Already Learning Together
+
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Dashboard Design -->
+
+        <div class="hero-visual reveal">
+
+
+            <div class="visual-ring ring-a"></div>
+
+            <div class="visual-ring ring-b"></div>
+
+
+            <div class="dashboard-card">
+
+
+                <div class="dash-top">
+
+                    <div>
+
+                            <small>
+
+                                Good Morning, Rupika 👋
+
+                            </small>
+
+
+                            <h3>
+
+                                Keep Growing Today!
+
+                            </h3>
+
+                        </div>
+
+
+                        <div class="mini-avatar">
+
+                            R
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Coin Card -->
+
+                    <div class="coin-card">
+
+                        <div>
+
+                            <small>
+
+                                YOUR BALANCE
+
+                            </small>
+
+
+                            <h2>
+
+                                <span>✦</span>
+
+                                12,450
+
+                            </h2>
+
+
+                            <p>
+
+                                SkillCoins
+
+                            </p>
+
+                        </div>
+
+
+                        <b>
+
+                            +850 This Month
+
+                        </b>
+
+                    </div>
+
+
+                    <!-- Sessions -->
+
+                    <div class="session-title">
+
+                        <h4>
+
+                            Today's Sessions
+
+                        </h4>
+
+
+                        <a href="#dashboard">
+
+                            View All
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="session-item">
+
+                        <div class="skill-icon python">
+
+                            ⌘
+
+                        </div>
+
+
+                        <div>
+
+                            <strong>
+
+                                Python Basics
+
+                            </strong>
+
+
+                            <small>
+
+                                With Rahul • 5:30 PM
+
+                            </small>
+
+                        </div>
+
+
+                        <span class="live">
+
+                            LIVE
+
+                        </span>
+
+                    </div>
+
+
+                    <div class="session-item">
+
+                        <div class="skill-icon design">
+
+                            ✦
+
+                        </div>
+
+
+                        <div>
+
+                            <strong>
+
+                                UI/UX Design
+
+                            </strong>
+
+
+                            <small>
+
+                                With Ananya • 7:00 PM
+
+                            </small>
+
+                        </div>
+
+
+                        <span class="soon">
+
+                            SOON
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Floating Cards -->
+
+                <div class="float-card teacher-card">
+
+                    <div class="float-icon">
+
+                        🎓
+
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+
+                            Teach & Earn
+
+                        </strong>
+
+
+                        <small>
+
+                            +500 SkillCoins
+
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="float-card match-card">
+
+                    <span>
+
+                        ✨
+
+                    </span>
+
+
+                    <div>
+
+                        <strong>
+
+                            98% Match
+
+                        </strong>
+
+
+                        <small>
+
+                            Perfect Learning Partner
+
+                        </small>
+
+                    </div>
+
+                </div>
+
+                <div class="float-card cert-card">
+
+                    <span>
+
+                        🏆
+
+                    </span>
+
+
+                    <div>
+
+                        <strong>
+
+                            Certificate
+
+                        </strong>
+
+
+                        <small>
+
+                            Skill Verified
+
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Bottom Scroll -->
+
+            <div class="hero-bottom">
+
+                <span>
+
+                    Scroll To Explore
+
+                </span>
+
+
+                <div class="scroll-line"></div>
+
+
+                <span>
+
+                    01 / 08
+
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="stats reveal">
+            <div class="stat">
+                <strong class="counter" data-target="5800">5800+</strong>
+                <span>Active Students</span>
+            </div>
+
+            <div class="stat">
+                <strong class="counter" data-target="500">500+</strong>
+                <span>Skills Available</span>
+            </div>
+
+            <div class="stat">
+                <strong class="counter" data-target="25000">25000+</strong>
+                <span>Skill Swaps</span>
+            </div>
+
+            <div class="stat">
+                <strong class="counter" data-target="96">96%</strong>
+                <span>Happy Learners</span>
+            </div>
+        </section>
+
+
+
+
+        <!-- SKILL SEARCH -->
+
+        <section
+            class="search-section"
+            id="skills">
+
+
+            <div class="section-head reveal">
+
+
+                <span class="section-tag">
+                    200+ VERIFIED STUDENT SKILLS
+                </span>
+
+        <h2>
+                    What Do You Want To
+                    <em>
+                        Learn?
+                    </em>
+                </h2>
+
+
+                <p>
+                    Search from 200+ skills taught by 10,000+ top student mentors across India.
+                </p>
+
+            </div>
+
+
+            <div class="search-box reveal">
+
+
+                <span class="search-icon">
+                    ⌕
+                </span>
+
+
+                <input
+                    id="skillSearch"
+                    type="text"
+                    placeholder="Search from 200+ skills: Python, React, UI/UX, Public Speaking, Finance...">
+
+
+                <button id="searchBtn" type="button">
+                    Find Skills
+                    <span>
+                        →
+                    </span>
+                </button>
+
+            </div>
+
+            <!-- Category Filter Tabs (Clicking any opens the 200+ Skills Directory Page) -->
+            <div class="skills-filter-bar reveal">
+                <span class="popular-label" style="color: var(--text-light); font-size: 11px; font-weight: 700; margin-right: 6px;">Popular Categories:</span>
+                <button class="skill-tab" data-cat="all">🌟 All 200+ Skills</button>
+                <button class="skill-tab" data-cat="programming">💻 Coding</button>
+                <button class="skill-tab" data-cat="web-mobile">🌐 Web &amp; Mobile</button>
+                <button class="skill-tab" data-cat="ai-data">🤖 AI &amp; Data</button>
+                <button class="skill-tab" data-cat="design">🎨 UI/UX &amp; Design</button>
+                <button class="skill-tab" data-cat="languages">🗣️ Languages</button>
+                <button class="skill-tab" data-cat="business">📊 Business</button>
+                <button class="skill-tab" data-cat="music">🎸 Music</button>
+                <button class="skill-tab" data-cat="academics">🔬 Academics</button>
+            </div>
+
+            <div
+                class="search-result"
+                id="searchResult">
+            </div>
+
+        </section>
+
+
+        <!-- HOW IT WORKS -->
+
+        <section
+            class="how-section"
+            id="how-it-works">
+
+
+            <div class="section-head left reveal">
+
+
+                <span class="section-tag">
+
+                    SIMPLE • FAIR • REWARDING
+
+                </span>
+
+
+                <h2>
+
+                    Knowledge Is More Valuable
+
+                    <br>
+
+                    When We
+
+                    <em>
+
+                        Share It.
+
+                    </em>
+
+                </h2>
+
+
+                
+
+            </div>
+
+
+            <div class="steps">
+
+
+                <!-- Step 1 -->
+
+                <article class="step reveal">
+
+
+                    <span class="step-no">
+
+                        01
+
+                    </span>
+
+
+                    <div class="step-icon">
+
+                        📝
+
+                    </div>
+
+
+                    <h3>
+
+                        Create Your Profile
+
+                    </h3>
+
+
+                    <p>
+
+                        Add your college,
+                        skills you know,
+                        and skills you want to learn.
+
+                        You receive
+
+                        <b>
+
+                            10,000 SkillCoins
+
+                        </b>
+
+                        when you join.
+
+                    </p>
+
+
+                    <a href="get-started.html">
+
+                        Create Profile →
+
+                    </a>
+
+                </article>
+
+
+                <!-- Step 2 -->
+
+                <article class="step reveal">
+
+
+                    <span class="step-no">
+
+                        02
+
+                    </span>
+
+
+                    <div class="step-icon">
+
+                        🤝
+
+                    </div>
+
+
+                    <h3>
+
+                        Find Your Skill Match
+
+                    </h3>
+
+
+                    <p>
+
+                        Discover students who can teach
+                        what you need,
+                        or connect with learners
+                        interested in your skills.
+
+                    </p>
+
+
+                    <a href="#skills">
+
+                        Explore Skills →
+
+                    </a>
+
+                </article>
+
+
+                <!-- Step 3 -->
+
+                <article class="step reveal">
+
+
+                    <span class="step-no">
+
+                        03
+
+                    </span>
+
+
+                    <div class="step-icon">
+
+                        🚀
+
+                    </div>
+
+
+                    <h3>
+
+                        Learn, Teach & Grow
+
+                    </h3>
+
+
+                    <p>
+
+                        Teach to earn coins,
+                        learn by spending coins,
+                        collect achievements,
+                        and build your portfolio.
+
+                    </p>
+
+
+                    <a href="#dashboard">
+
+                        Start Growing →
+
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLCOINS -->
+
+        <section class="coin-section">
+
+
+            <div class="coin-copy reveal">
+
+
+                <span class="section-tag light">
+
+                    THE SKILLCOIN ECONOMY
+
+                </span>
+
+
+                <h2>
+
+                    Your Knowledge
+
+                    <br>
+
+                    Has
+
+                    <em>
+
+                        Value.
+
+                    </em>
+
+                </h2>
+
+
+                <p>
+
+                    SkillCoins make learning accessible
+                    and reward students
+                    who share what they know.
+
+                </p>
+
+
+                <div class="coin-points">
+
+
+                    <div>
+
+                        <b>
+
+                            10,000
+
+                        </b>
+
+
+                        <span>
+
+                            Coins When You Register
+
+                        </span>
+
+                    </div>
+
+
+                    <div>
+
+                        <b>
+
+                            +500
+
+                        </b>
+
+
+                        <span>
+
+                            Average Reward For Teaching
+
+                        </span>
+
+                    </div>
+
+
+                    <div>
+
+                        <b>
+
+                            −300
+
+                        </b>
+
+
+                        <span>
+
+                            Average Cost To Learn
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <a
+                    href="get-started.html"
+                    class="btn btn-white">
+
+                    Get Your Free Coins
+
+                    <span>
+
+                        →
+
+                    </span>
+
+                </a>
+
+            </div>
+
+
+            <!-- Coin Animation -->
+
+            <div class="coin-visual reveal">
+
+
+                <div class="coin coin-back">
+
+                    ✦
+
+                </div>
+
+
+                <div class="coin coin-mid">
+
+                    S
+
+                </div>
+
+
+                <div class="coin coin-front">
+
+                    <span>
+
+                        SKILL
+
+                    </span>
+
+
+                    <b>
+
+                        S
+
+                    </b>
+
+
+                    <span>
+
+                        NESTRA
+
+                    </span>
+
+                </div>
+
+
+                <div class="coin-spark s1">
+
+                    ✦
+
+                </div>
+
+
+                <div class="coin-spark s2">
+
+                    ✧
+
+                </div>
+
+
+                <div class="coin-spark s3">
+
+                    ✦
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES -->
+
+        <section
+            class="features"
+            id="features">
+
+
+            <div class="section-head reveal">
+
+
+                <span class="section-tag">
+
+                    BUILT FOR STUDENT GROWTH
+
+                </span>
+
+
+                <h2>
+
+                    Everything You Need To
+
+                    <br>
+
+                    <em>
+
+                        Learn Without Limits.
+
+                    </em>
+
+                </h2>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+
+                <!-- Smart Matching -->
+
+
+                <article class="feature-card large reveal">
+
+
+                    <div class="feature-icon">
+
+                        ✦
+
+                    </div>
+
+
+                    <span>
+
+                        SMART MATCHING
+
+                    </span>
+
+
+                    <h3>
+
+                        Find The Right Person,
+
+                        <br>
+
+                        Not Just The Right Course.
+
+                    </h3>
+
+
+                    <p>
+
+                        Intelligent matching helps you
+                        discover compatible teachers
+                        and learners based on skills,
+                        level, availability, and goals.
+
+                    </p>
+
+
+                    <div class="match-preview">
+
+
+                        <div>
+
+
+                            <span class="avatar a1">
+
+                                R
+
+                            </span>
+
+
+                            <span class="avatar a2">
+
+                                A
+
+                            </span>
+
+
+                            <span class="match-heart">
+
+                                ♥
+
+                            </span>
+
+                        </div>
+
+
+                        <b>
+
+                            98% Skill Match
+
+                        </b>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Live Learning -->
+
+                <article class="feature-card purple reveal">
+
+
+                    <div class="feature-icon">
+
+                        ◉
+
+                    </div>
+
+
+                    <span>
+
+                        LEARN TOGETHER
+
+                    </span>
+
+
+                    <h3>
+
+                        Live Sessions
+
+                        <br>
+
+                        That Feel Natural.
+
+                    </h3>
+
+
+                    <p>
+
+                        Video, chat,
+                        screen sharing,
+                        whiteboard,
+                        notes,
+                        and scheduling
+                        in one place.
+
+                    </p>
+
+
+                    
+
+                </article>
+
+
+                <!-- Certificates -->
+
+                <article class="feature-card reveal">
+
+
+                    <div class="feature-icon">
+
+                        ▣
+
+                    </div>
+
+
+                    <span>
+
+                        BUILD YOUR PROOF
+
+                    </span>
+
+
+                    <h3>
+
+                        Certificates
+
+                        & Portfolio
+
+                    </h3>
+
+
+                    <p>
+
+                        Show verified skills,
+                        projects,
+                        reviews,
+                        and achievements
+                        in one shareable profile.
+
+                    </p>
+
+                </article>
+
+
+                <!-- AI Assistant -->
+
+                <article class="feature-card reveal">
+
+
+                    <div class="feature-icon">
+
+                        ⌁
+
+                    </div>
+
+
+                    <span>
+
+                        AI ASSISTANT
+
+                    </span>
+
+
+                    <h3>
+
+                        Your Personal
+
+                        Learning Guide
+
+                    </h3>
+
+
+                    <p>
+
+                        Get roadmaps,
+                        study plans,
+                        mentor suggestions,
+                        project ideas,
+                        and resume feedback.
+
+                    </p>
+
+                </article>
+
+
+                <!-- Communities -->
+
+                <article class="feature-card reveal">
+
+
+                    <div class="feature-icon">
+
+                        ♜
+
+                    </div>
+
+
+                    <span>
+
+                        COMMUNITY
+
+                    </span>
+
+
+                    <h3>
+
+                        Grow With
+
+                        Your People
+
+                    </h3>
+
+
+                    <p>
+
+                        Ask doubts,
+                        share resources,
+                        discuss projects,
+                        and join skill-based communities.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILL CATEGORIES -->
+
+        <section class="categories">
+
+
+            <div class="category-copy reveal">
+
+
+                <span class="section-tag">
+
+                    500+ SKILLS TO EXPLORE
+
+                </span>
+
+
+                <h2>
+
+                    One Platform.
+
+                    <br>
+
+                    <em>
+
+                        Every Passion.
+
+                    </em>
+
+                </h2>
+
+
+        <p>
+
+                    From programming and AI
+                    to music,
+                    sports,
+                    business,
+                    and communication—
+
+                    there is always someone
+                    ready to share what they know.
+
+                </p>
+
+
+               
+
+            </div>
+
+
+            <!-- Categories -->
+
+            <div class="category-cloud reveal">
+
+
+                <button class="cat active">
+
+                    💻 Programming
+
+                </button>
+
+
+                <button class="cat">
+
+                    🤖 AI & ML
+
+                </button>
+
+
+                <button class="cat">
+
+                    🎨 UI/UX Design
+
+                </button>
+
+
+                <button class="cat">
+
+                    📊 Data Science
+
+                </button>
+
+
+                <button class="cat">
+
+                    🎤 Public Speaking
+
+                </button>
+
+
+                <button class="cat">
+
+                    📷 Photography
+
+                </button>
+
+
+                <button class="cat">
+
+                    🌐 Languages
+
+                </button>
+
+
+                <button class="cat">
+
+                    🎬 Video Editing
+
+                </button>
+
+
+                <button class="cat">
+
+                    📈 Digital Marketing
+
+                </button>
+
+
+                <button class="cat">
+
+                    💼 Business
+
+                </button>
+
+
+                <button class="cat">
+
+                    🎵 Music
+
+                </button>
+
+
+                <button class="cat">
+
+                    ☁️ Cloud Computing
+
+                </button>
+
+
+                <button class="cat">
+
+                    🔐 Cyber Security
+
+                </button>
+
+
+                <button class="cat">
+
+                    ✍️ Writing
+
+                </button>
+
+
+                <button class="cat">
+
+                    🤖 Robotics
+
+                </button>
+
+
+                <button class="cat">
+
+                    ⚽ Sports
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SUCCESS STORIES & REVIEWS MARQUEE -->
+        <section class="stories-marquee-section" id="stories">
+
+            <div class="section-head reveal" style="text-align: center; margin-bottom: 45px;">
+                <span class="section-tag">COMMUNITY REVIEWS</span>
+                <h2 style="font-size: clamp(32px, 4vw, 48px); font-weight: 800; font-family: 'Outfit', sans-serif; margin-top: 12px;">
+                    More Than A Platform.
+                    <br>
+                    <em style="font-style: normal; background: var(--gradient-primary); -webkit-background-clip: text; background-clip: text; color: transparent;">A Learning Movement.</em>
+                </h2>
+                <p style="color: var(--text-light); max-width: 600px; margin: 14px auto 0; font-size: 15px;">
+                    See how thousands of learners and mentors exchange skills every single day.
+                </p>
+            </div>
+
+            <!-- Sideways Infinite Scroll Container -->
+            <div class="marquee-wrapper">
+                
+                <!-- ROW 1: LEFTHAND INFINITE SCROLL -->
+                <div class="marquee-track marquee-left">
+                    <div class="marquee-content">
+                        
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Clara" class="avatar-img" />
+                                <span class="reviewer-name">Clara</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">The matching is scarily good. I was connected with someone who <em>exactly</em> fit what I needed.</p>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Daniel" class="avatar-img" />
+                                <span class="reviewer-name">Daniel</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">I've been freelancing for years — now I finally have a space to give back and grow at the same time.</p>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Mika" class="avatar-img" />
+                                <span class="reviewer-name">Mika</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">I swapped my guitar lessons for Japanese. That's SkillNestra for you.</p>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Logan" class="avatar-img" />
+                                <span class="reviewer-name">Logan</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">I didn't expect to find such active learners. It feels like a genuine community of driven peers.</p>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Aarav" class="avatar-img" />
+                                <span class="reviewer-name">Aarav</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">Taught Python, learned UI/UX design in return. The SkillCoin system makes it completely seamless!</p>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Sophia" class="avatar-img" />
+                                <span class="reviewer-name">Sophia</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">The peer-to-peer approach removes all the pressure of traditional courses. Highly recommended!</p>
+                    </div>
+
+                    </div>
+
+                    <!-- Duplicate set for continuous seamless looping -->
+                    <div class="marquee-content" aria-hidden="true">
+                        
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Clara" class="avatar-img" />
+                                <span class="reviewer-name">Clara</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">The matching is scarily good. I was connected with someone who <em>exactly</em> fit what I needed.</p>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Daniel" class="avatar-img" />
+                                <span class="reviewer-name">Daniel</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">I've been freelancing for years — now I finally have a space to give back and grow at the same time.</p>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Mika" class="avatar-img" />
+                                <span class="reviewer-name">Mika</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">I swapped my guitar lessons for Japanese. That's SkillNestra for you.</p>
+                    </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Logan" class="avatar-img" />
+                                <span class="reviewer-name">Logan</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">I didn't expect to find such active learners. It feels like a genuine community of driven peers.</p>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Aarav" class="avatar-img" />
+                                <span class="reviewer-name">Aarav</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">Taught Python, learned UI/UX design in return. The SkillCoin system makes it completely seamless!</p>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Sophia" class="avatar-img" />
+                                <span class="reviewer-name">Sophia</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">The peer-to-peer approach removes all the pressure of traditional courses. Highly recommended!</p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- ROW 2: RIGHTHAND INFINITE SCROLL -->
+                <div class="marquee-track marquee-right">
+                    <div class="marquee-content">
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Andre" class="avatar-img" />
+                                <span class="reviewer-name">Andre</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">This should've existed 10 years ago. I'm so in.</p>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Theo" class="avatar-img" />
+                                <span class="reviewer-name">Theo</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">SkillNestra makes you feel smart just for showing up.</p>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Jasmine" class="avatar-img" />
+                                <span class="reviewer-name">Jasmine</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">I've been on other platforms. This one actually respects your time.</p>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Rohan" class="avatar-img" />
+                                <span class="reviewer-name">Rohan</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">Building projects with peer mentors gave me the portfolio I needed to land my summer internship.</p>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Elena" class="avatar-img" />
+                                <span class="reviewer-name">Elena</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">Trading public speaking tips for backend node.js code review was the best exchange I've ever made.</p>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Kavya" class="avatar-img" />
+                                <span class="reviewer-name">Kavya</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">No subscription traps, just genuine students helping students level up every day.</p>
+                    </div>
+
+                    </div>
+
+                    <!-- Duplicate set for continuous seamless looping -->
+                    <div class="marquee-content" aria-hidden="true">
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Andre" class="avatar-img" />
+                                <span class="reviewer-name">Andre</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">This should've existed 10 years ago. I'm so in.</p>
+                    </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Theo" class="avatar-img" />
+                                <span class="reviewer-name">Theo</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">SkillNestra makes you feel smart just for showing up.</p>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Jasmine" class="avatar-img" />
+                                <span class="reviewer-name">Jasmine</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">I've been on other platforms. This one actually respects your time.</p>
+                    </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Rohan" class="avatar-img" />
+                                <span class="reviewer-name">Rohan</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">Building projects with peer mentors gave me the portfolio I needed to land my summer internship.</p>
+                    </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Elena" class="avatar-img" />
+                                <span class="reviewer-name">Elena</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">Trading public speaking tips for backend node.js code review was the best exchange I've ever made.</p>
+                    </div>
+
+                        <div class="review-card">
+                            <div class="card-header">
+                                <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=120&amp;auto=format&amp;fit=crop&amp;q=80" alt="Kavya" class="avatar-img" />
+                                <span class="reviewer-name">Kavya</span>
+                            </div>
+                            <div class="card-divider"></div>
+                            <p class="review-text">No subscription traps, just genuine students helping students level up every day.</p>
+                        </div>
+
+                    </div>
+                    </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PREMIUM -->
+
+
+        <section
+            class="premium"
+            id="premium">
+
+
+            <div class="premium-top reveal">
+
+
+                <div>
+
+
+                    <span class="section-tag">
+
+                        SKILLNESTRA PREMIUM ✦
+
+                    </span>
+
+
+                    <h2>
+
+                        Unlock Your Complete
+
+                        <br>
+
+                        <em>
+
+                            Growth Experience.
+
+                        </em>
+
+                    </h2>
+
+                </div>
+
+
+                <p>
+
+                    Go beyond the basics
+                    with AI support,
+                    verified certificates,
+                    unlimited SkillCoins,
+                    recordings,
+                    and more.
+
+                </p>
+
+            </div>
+
+
+            <!-- Pricing -->
+
+            <div class="pricing-grid">
+
+
+                <!-- Monthly -->
+
+                <article class="price-card reveal">
+
+
+                    <span class="plan-label">
+
+                        MONTHLY
+
+                    </span>
+
+
+                    <h3>
+
+                        Premium Monthly
+
+                    </h3>
+
+
+                    <div class="price">
+
+                        ₹99
+
+                        <span>
+
+                            / Month
+
+                        </span>
+
+                    </div>
+
+
+                    <p>
+
+                        Flexible access for one month.
+
+                    </p>
+
+
+                    <a
+                        href="#premium"
+                        class="btn btn-outline">
+
+                        Choose Monthly
+
+                    </a>
+
+                </article>
+
+
+                <!-- Quarterly -->
+
+                <article class="price-card popular-plan reveal">
+
+
+                    <div class="popular-badge">
+
+                        MOST POPULAR
+
+                    </div>
+
+
+                    <span class="plan-label">
+
+                        QUARTERLY
+
+                    </span>
+
+
+                    <h3>
+
+                        Premium 3 Months
+
+                    </h3>
+
+
+                    <div class="price">
+
+                        ₹249
+
+                        <span>
+
+                            / 3 Months
+
+                        </span>
+
+                    </div>
+
+
+                    <p>
+
+                        Save more and grow consistently.
+
+                    </p>
+
+
+                    <a
+                        href="#premium"
+                        class="btn btn-main">
+
+                        Choose Quarterly
+
+                        <span>
+
+                            →
+
+                        </span>
+
+                    </a>
+
+                </article>
+
+
+                <!-- Yearly -->
+
+                <article class="price-card reveal">
+
+
+                    <span class="plan-label">
+
+                        YEARLY
+
+                    </span>
+
+
+                    <h3>
+
+                        Premium Yearly
+
+                    </h3>
+
+
+                    <div class="price">
+
+                        ₹799
+
+                        <span>
+
+                            / Year
+
+                        </span>
+
+                    </div>
+
+
+                    <p>
+
+                        Best value for serious learners.
+
+                    </p>
+
+
+                    <a
+                        href="#premium"
+                        class="btn btn-outline">
+
+                        Choose Yearly
+
+                    </a>
+
+                </article>
+
+            </div>
+
+
+            <!-- Premium Benefits -->
+
+            <div class="premium-benefits reveal">
+
+
+                <span>
+
+                    ✓ Verified Digital Certificates
+
+                </span>
+
+
+                <span>
+
+                    ✓ Unlimited SkillCoins
+
+                </span>
+
+
+                <span>
+
+                    ✓ AI Learning Assistant
+
+                </span>
+                <span>
+
+                    ✓ Record Sessions
+
+                </span>
+
+
+                <span>
+
+                    ✓ Full Chat History
+
+                </span>
+
+
+                <span>
+
+                    ✓ Ad-Free Experience
+
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- WHY SKILLNESTRA (PREMIUM FEATURE CARDS) -->
+        <section class="why-skillnestra-section reveal" id="why-skillnestra">
+            <div class="why-header text-center">
+                <span class="small-tag">PREMIUM ADVANTAGES</span>
+                <h2>Why <span>SkillNestra</span> Premium</h2>
+                <p>Unlock every superpower you need to accelerate your learning, build a standout portfolio, and land top company internships.</p>
+            </div>
+
+            <div class="why-cards-grid">
+                <!-- 1. AI Learning Assistant -->
+                <div class="why-card">
+                    <div class="why-icon">🤖</div>
+                    <h3>⭐ AI Learning Assistant</h3>
+                    <p>24/7 AI tutor matching, instant doubt resolution, and personalized step-by-step learning roadmaps tailored to your pace.</p>
+                </div>
+
+                <!-- 2. AI Resume Builder -->
+                <div class="why-card">
+                    <div class="why-icon">📄</div>
+                    <h3>⭐ AI Resume Builder</h3>
+                    <p>Automatically generate ATS-friendly resumes backed by your completed peer projects, SkillCoins earned, and verified ratings.</p>
+                </div>
+
+                <!-- 3. Unlimited Skill Requests -->
+                <div class="why-card">
+                    <div class="why-icon">🚀</div>
+                    <h3>⭐ Unlimited Skill Requests</h3>
+                    <p>Request 1-on-1 mentorship sessions for any advanced skill across 200+ topics without monthly limits or coin caps.</p>
+                </div>
+
+                <!-- 4. Verified Certificates -->
+                <div class="why-card">
+                    <div class="why-icon">🎓</div>
+                    <h3>⭐ Verified Certificates</h3>
+                    <p>Earn shareable digital accomplishment certificates for every skill mastered, verifiable directly on LinkedIn and job applications.</p>
+                </div>
+
+                <!-- 5. Personal Portfolio Page -->
+                <div class="why-card">
+                    <div class="why-icon">🌐</div>
+                    <h3>⭐ Personal Portfolio Page</h3>
+                    <p>Get a custom, standalone student website showcasing your skills, verified mentor reviews, and live project demos.</p>
+                </div>
+
+                <!-- 6. Recorded Session Archives -->
+                <div class="why-card">
+                    <div class="why-icon">📹</div>
+                    <h3>⭐ Recorded Session Archives</h3>
+                    <p>Enjoy unlimited cloud storage to record and rewatch your 1-on-1 video mentorship sessions anytime for revision.</p>
+                </div>
+
+                <!-- 7. Recruiter Direct Match -->
+                <div class="why-card">
+                    <div class="why-icon">💼</div>
+                    <h3>⭐ Recruiter Direct Match</h3>
+                    <p>Push your student profile directly to hiring teams at top companies like Google, Microsoft, Meta, and Amazon.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- TESTIMONIAL -->
+
+        <section class="testimonial-section">
+
+
+            <div class="section-head reveal">
+
+
+                <span class="section-tag">
+
+                    LOVED BY STUDENTS
+
+                </span>
+
+
+                <h2>
+
+                    More Than A Platform.
+
+                    <br>
+
+                    <em>
+
+                        A Learning Movement.
+
+                    </em>
+
+                </h2>
+
+            </div>
+
+
+            <div class="testimonial-wrap reveal">
+
+
+                <button
+                    class="slider-arrow"
+                    id="prevTest">
+
+                    ←
+
+                </button>
+
+
+                <div
+                    class="testimonial"
+                    id="testimonial">
+
+
+                    <div class="stars">
+
+                        ★★★★★
+
+                    </div>
+
+
+                    <blockquote>
+
+                        “The best part is that
+                        I never feel like I am learning alone.
+
+                        I found a Java mentor,
+                        taught English communication,
+                        earned coins,
+                        and made friends
+                        from other colleges.”
+
+                    </blockquote>
+
+
+                    <div class="test-user">
+
+
+                        <div class="test-avatar">
+
+                            M
+
+                        </div>
+
+
+                        <div>
+
+                            <b>
+
+                                Meghana Reddy
+
+                            </b>
+
+
+                            <span>
+
+                                2nd Year • CSE Student
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    class="slider-arrow"
+                    id="nextTest">
+
+                    →
+
+                </button>
+
+            </div>
+
+
+            <div
+                class="dots"
+                id="dots">
+
+
+                <i class="active"></i>
+
+                <i></i>
+
+                <i></i>
+
+            </div>
+
+        </section>
+
+
+        <!-- FAQ -->
+
+        <section
+            class="faq-section"
+            id="faq">
+
+
+            <div class="faq-copy reveal">
+
+
+                <span class="section-tag">
+
+                    GOT QUESTIONS?
+
+                </span>
+
+
+                <h2>
+
+                    We Have The
+
+                    <br>
+
+                    <em>
+
+                        Answers.
+
+                    </em>
+
+                </h2>
+
+
+                <p>
+
+                    Everything you need to know
+                    before starting
+                    your SkillNestra journey.
+
+                </p>
+
+
+                <a
+                    href="help-center.html"
+                    class="text-link">
+
+                    Visit Help Center →
+
+                </a>
+
+            </div>
+
+
+            <div class="faq-list reveal">
+
+
+                <div class="faq-item active">
+
+
+                    <button>
+
+                        What Is SkillNestra?
+
+                        <span>
+
+                            +
+
+                        </span>
+
+                    </button>
+
+
+                    <div class="faq-answer">
+
+                        SkillNestra is a student-to-student
+                        skill exchange platform where students
+                        teach what they know
+                        and learn what they need
+                        using SkillCoins
+                        instead of paying for every lesson.
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item">
+
+
+                    <button>
+
+                        How Do SkillCoins Work?
+
+                        <span>
+
+                            +
+
+                        </span>
+
+                    </button>
+
+
+                    <div class="faq-answer">
+
+                        You receive 10,000 SkillCoins
+                        after registration.
+
+                        You earn more by teaching skills
+                        and spend coins when learning
+                        from other students.
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item">
+
+
+                    <button>
+
+                        Is SkillNestra Free To Use?
+
+                        <span>
+
+                            +
+
+                        </span>
+
+                    </button>
+
+
+                    <div class="faq-answer">
+
+                        Yes.
+
+                        The Free plan allows you
+                        to use SkillCoins
+                        and access chats for 30 days.
+
+                        Premium unlocks unlimited coins,
+                        AI assistance,
+                        recordings,
+                        full chat history,
+                        certificates,
+                        and an ad-free experience.
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item">
+
+
+                    <button>
+
+                        Can I Change My Skills Later?
+
+                        <span>
+
+                            +
+
+                        </span>
+
+                    </button>
+
+
+                    <div class="faq-answer">
+
+                        Yes.
+
+                        You can update
+                        your skills offered
+                        and skills wanted
+                        from your profile
+                        whenever your interests
+                        or goals change.
+
+                    </div>
+
+                </div>
+
+
+                <div class="faq-item">
+
+
+                    <button>
+
+                        How Are Certificates Verified?
+
+                        <span>
+
+                            +
+
+                        </span>
+
+                    </button>
+
+
+                    <div class="faq-answer">
+
+                        Premium members can receive
+                        verified digital certificates
+                        after completing eligible
+                        learning paths and sessions.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FINAL CTA -->
+
+        <section class="cta-section">
+
+
+            <div class="cta-glow"></div>
+
+
+            <span class="section-tag light reveal">
+
+                YOUR NEXT SKILL STARTS HERE
+
+            </span>
+
+
+            <h2 class="reveal">
+
+                Ready To Turn What You Know
+
+                <br>
+
+                Into
+
+                <em>
+
+                    What You Can Become?
+
+                </em>
+
+            </h2>
+
+
+            <p class="reveal">
+
+                Join SkillNestra today.
+
+                Get 10,000 SkillCoins
+                and start learning,
+                teaching,
+                and growing
+                with students like you.
+
+            </p>
+
+
+            <a
+                href="get-started.html"
+                class="btn btn-white reveal">
+
+                Create Your Free Account
+
+                <span>
+
+                    →
+
+                </span>
+
+            </a>
+
+        </section>
+
+        <!-- CREATORS & PROBLEMS FACED WRAPPER DIV -->
+        <div class="creators-wrapper reveal" id="creators">
+            <div class="creators-container">
+                
+                <!-- CARD 1: CREATORS -->
+                <article class="creator-card creators-info-card">
+                    <div class="creator-header text-center">
+                        <span class="card-badge-tag">PLATFORM ARCHITECTS</span>
+                    <h2>Meet the Creators Behind <span>SkillNestra</span></h2>
+                    </div>
+                    
+                    <div class="creators-grid">
+                        <!-- M. Rupika -->
+                        <div class="creator-profile">
+                            <div class="creator-top">
+                            <div class="creator-avatar avatar-rupika">MR</div>
+                                <div>
+                                    <h3>M. Rupika</h3>
+                                    <span class="creator-college">CSE Department - MIET College</span>
+                                </div>
+                            </div>
+                                <ul class="creator-contrib-list">
+                                <li>Designed UI/UX glassmorphic layout & design system</li>
+                                <li>Built SkillCoins economy flow & initial 10,000 bonus logic</li>
+                                <li>Integrated AI chatbot assistant & video player modal</li>
+                                </ul>
+                        </div>
+
+                        <!-- K. Archana -->
+                        <div class="creator-profile">
+                            <div class="creator-top">
+                            <div class="creator-avatar avatar-archana">KA</div>
+                                <div>
+                                <h3>K. Archana</h3>
+                                    <span class="creator-college">CSE Department - MIET College</span>
+                                </div>
+                            </div>
+                                <ul class="creator-contrib-list">
+                                <li>Engineered Web3Forms API contact integration</li>
+                                <li>Built 200+ skills directory catalog & live search indexing</li>
+                                <li>Developed 10 company internships portal & campus hubs</li>
+                                </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CARD 2: PROBLEMS FACED & OVERCOME -->
+                <article class="creator-card challenges-card">
+                    <div class="creator-header text-center">
+                        <span class="card-badge-tag tag-breakthrough">ENGINEERING BREAKTHROUGHS</span>
+                        <h2>Problems Faced & How We <span>Overcame Them</span></h2>
+                    </div>
+                    
+                    <div class="challenges-grid">
+                        <!-- Challenge 1 -->
+                        <div class="challenge-item">
+                            <div class="challenge-header">
+                            <div class="challenge-icon">⚡</div>
+                                <h4>1. Web3Forms API Conflict</h4>
+                            </div>
+                            <div class="challenge-body">
+                                <div class="complication-box">
+                                    <strong>Problem:</strong> Form errors from duplicate <code>access_key</code> parameters in FormData.
+                                </div>
+                                <div class="solution-box">
+                                    <strong>Solution:</strong> Serialized inputs to clean JSON payload with explicit headers.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Challenge 2 -->
+                        <div class="challenge-item">
+                            <div class="challenge-header">
+                            <div class="challenge-icon">🪙</div>
+                                <h4>2. Multi-Page Coin Sync</h4>
+                            </div>
+                            <div class="challenge-body">
+                                <div class="complication-box">
+                                    <strong>Problem:</strong> Syncing 10,000 SkillCoins balance across 14 pages.
+                                </div>
+                                <div class="solution-box">
+                                    <strong>Solution:</strong> Created centralized localStorage state handler in <code>script.js</code>.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Challenge 3 -->
+                        <div class="challenge-item">
+                            <div class="challenge-header">
+                            <div class="challenge-icon">🔎</div>
+                                <h4>3. 200+ Skills Live Search</h4>
+                            </div>
+                            <div class="challenge-body">
+                                <div class="complication-box">
+                                    <strong>Problem:</strong> Search lag when filtering hundreds of skill cards simultaneously.
+                                </div>
+                                <div class="solution-box">
+                                    <strong>Solution:</strong> Optimized DOM queries with category indexing & debouncing.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+
+        <div class="footer-top">
+
+
+            <!-- Brand -->
+
+            <div class="footer-brand">
+
+
+                <a
+                    href="#top"
+                    class="logo">
+
+
+                    <span class="logo-mark">
+
+                        S
+
+                    </span>
+
+
+                    <span>
+
+                        Skill<span>Nestra</span>
+
+                    </span>
+
+                </a>
+
+
+                <p>
+
+                    India's student-to-student
+                    skill exchange network.
+
+                    Learn,
+                    teach,
+                    and grow together.
+
+                </p>
+
+
+                <div class="socials">
+
+
+                    <a href="#">
+
+                        in
+
+                    </a>
+
+
+                    <a href="#">
+
+                        𝕏
+
+                    </a>
+
+
+                    <a href="#">
+
+                        ◎
+
+                    </a>
+
+
+                    <a href="#">
+
+                        ▶
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Platform -->
+
+            <div>
+
+
+                <h4>
+
+                    Platform
+
+                </h4>
+
+
+                <a href="#skills">
+
+                    Explore Skills
+
+                </a>
+
+
+                <a href="#how-it-works">
+
+                    How It Works
+
+                </a>
+
+
+                <a href="#premium">
+
+                    Premium
+
+                </a>
+
+
+                <a href="#communities">
+
+                    Communities
+
+                </a>
+
+            </div>
+
+
+            <!-- Resources -->
+
+            <div>
+
+
+                <h4>
+
+                    Resources
+
+                </h4>
+
+
+                <a href="blog.html">
+
+                    Blog
+
+                </a>
+
+
+                <a href="#resources">
+
+                    Learning Resources
+
+                </a>
+
+
+                <a href="internships.html">
+
+                    Internships
+
+                </a>
+
+
+                <a href="#jobs">
+
+                    Job Board
+
+                </a>
+
+            </div>
+
+
+            <!-- Support -->
+
+            <div>
+
+
+                <h4>
+
+                    Support
+
+                </h4>
+
+
+                <a href="help-center.html">
+
+                    Help Center
+
+                </a>
+
+
+                <a href="help-center.html">
+
+                    Contact Us
+
+                </a>
+
+
+                <a href="report.html">
+
+                    Report A User
+
+                </a>
+
+
+                <a href="feedback.html">
+
+                    Feedback
+
+                </a>
+
+            </div>
+
+
+            <!-- Newsletter -->
+
+            <div>
+
+
+                <h4>
+
+                    Stay In The Loop
+
+                </h4>
+
+
+                <p class="newsletter-text">
+
+                    Get skill tips,
+                    opportunities,
+                    and product updates.
+
+                </p>
+
+
+                <form
+                    class="newsletter"
+                    id="newsletter">
+
+
+                    <input
+                        type="email"
+                        placeholder="Your Email"
+                        required>
+
+
+                    <button>
+
+                        →
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer Bottom -->
+
+        <div class="footer-bottom">
+
+
+            <span>
+
+                © 2026 SkillNestra.
+
+                Made For Students,
+                By Students.
+
+            </span>
+
+
+            <div>
+
+
+                <a href="privacy.html">
+
+                    Privacy Policy
+
+                </a>
+
+
+                <a href="terms.html">
+
+                    Terms & Conditions
+
+                </a>
+
+
+                <a href="cookies.html">
+
+                    Cookie Policy
+
+                </a>
+
+
+                <a href="careers.html">
+
+                    Careers
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Notification -->
+
+    <div
+        class="toast"
+        id="toast">
+
+    </div>
+
+
+    <!-- DEDICATED FULL-SCREEN 200+ SKILLS EXPLORER PAGE MODAL -->
+    <div class="skill-explorer-page" id="skillExplorerModal" aria-hidden="true">
+        <div class="explorer-page-content">
+            
+            <!-- Page Top Navigation Header -->
+            <div class="explorer-header">
+                <div class="explorer-brand">
+                    <span class="logo-mark">S</span>
+                    <h2>SkillNestra <span>200+ Skills Directory</span></h2>
+                </div>
+                <button class="close-explorer-btn" id="closeExplorerBtn" type="button" aria-label="Close Skills Explorer">
+                    ✕ Close Page
+                </button>
+            </div>
+
+            <!-- Page Banner -->
+            <div class="explorer-hero">
+                <span class="eyebrow">INDIA'S LARGEST STUDENT SKILL CATALOGUE</span>
+                <h1>Explore All <span>200+ Skills</span> &amp; Find Student Mentors</h1>
+                <p>Connect 1-on-1 with peer students who are ready to teach you today. Exchange skills with SkillCoins!</p>
+                
+                <div class="explorer-search-bar">
+                    <span>⌕</span>
+                    <input type="text" id="modalSkillSearch" placeholder="Type to filter 200+ skills (e.g. Python, Figma, Spanish, Calculus...)" />
+                    <span class="search-count-badge" id="modalSearchCount">200+ Skills</span>
+                </div>
+            </div>
+
+            <!-- Categories Quick Jump -->
+            <div class="explorer-categories" id="modalCategoryTabs">
+                <button class="modal-tab active" data-cat="all">🌟 All Skills (200+)</button>
+                <button class="modal-tab" data-cat="programming">💻 Programming (35)</button>
+                <button class="modal-tab" data-cat="web-mobile">🌐 Web &amp; Mobile (28)</button>
+                <button class="modal-tab" data-cat="ai-data">🤖 AI &amp; Data Science (26)</button>
+                <button class="modal-tab" data-cat="design">🎨 UI/UX &amp; Design (25)</button>
+                <button class="modal-tab" data-cat="languages">🗣️ Languages (22)</button>
+                <button class="modal-tab" data-cat="business">📊 Business &amp; Finance (24)</button>
+                <button class="modal-tab" data-cat="music">🎸 Music &amp; Hobbies (24)</button>
+                <button class="modal-tab" data-cat="academics">🔬 Academics (26)</button>
+            </div>
+
+            <!-- Dedicated Skills Cards Grid -->
+            <div class="explorer-skills-grid" id="modalSkillsGrid">
+                <!-- Populated dynamically via JS -->
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- AI Chatbot Floating Widget -->
+    <div class="chatbot-widget" id="chatbotWidget">
+        
+        <!-- Floating Toggle Button -->
+        <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open AI Assistant">
+            <div class="bot-avatar-icon">
+                <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="32" cy="32" r="30" fill="url(#botGrad1)"/>
+                    <circle cx="32" cy="32" r="18" fill="white"/>
+                    <rect x="30" y="8" width="4" height="7" rx="2" fill="#00d2ff"/>
+                    <circle cx="32" cy="6" r="4" fill="#00f2fe"/>
+                    <circle cx="32" cy="6" r="2" fill="white"/>
+                    <ellipse cx="25" cy="30" rx="3.5" ry="4.5" fill="#0088ff"/>
+                    <ellipse cx="39" cy="30" rx="3.5" ry="4.5" fill="#0088ff"/>
+                    <circle cx="26" cy="28.5" r="1.2" fill="white"/>
+                    <circle cx="40" cy="28.5" r="1.2" fill="white"/>
+                    <path d="M26 36C26 39.5 38 39.5 38 36" stroke="#0088ff" stroke-width="2.5" stroke-linecap="round"/>
+                    <circle cx="21" cy="34" r="2.5" fill="#ff7eb6" opacity="0.6"/>
+                    <circle cx="43" cy="34" r="2.5" fill="#ff7eb6" opacity="0.6"/>
+                    <defs>
+                        <linearGradient id="botGrad1" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#00c6ff"/>
+                            <stop offset="1" stop-color="#0072ff"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            <span class="bot-online-dot"></span>
+            <span class="bot-badge">AI</span>
+        </button>
+
+        <!-- Chatbot Popup Window -->
+        <div class="chatbot-window" id="chatbotWindow" aria-hidden="true">
+            
+            <!-- Header -->
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="header-avatar">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="32" r="30" fill="url(#botGrad2)"/>
+                            <circle cx="32" cy="32" r="18" fill="white"/>
+                            <rect x="30" y="8" width="4" height="7" rx="2" fill="#00d2ff"/>
+                            <circle cx="32" cy="6" r="4" fill="#00f2fe"/>
+                            <circle cx="32" cy="6" r="2" fill="white"/>
+                            <ellipse cx="25" cy="30" rx="3.5" ry="4.5" fill="#0088ff"/>
+                            <ellipse cx="39" cy="30" rx="3.5" ry="4.5" fill="#0088ff"/>
+                            <circle cx="26" cy="28.5" r="1.2" fill="white"/>
+                            <circle cx="40" cy="28.5" r="1.2" fill="white"/>
+                            <path d="M26 36C26 39.5 38 39.5 38 36" stroke="#0088ff" stroke-width="2.5" stroke-linecap="round"/>
+                            <circle cx="21" cy="34" r="2.5" fill="#ff7eb6" opacity="0.6"/>
+                            <circle cx="43" cy="34" r="2.5" fill="#ff7eb6" opacity="0.6"/>
+                            <defs>
+                                <linearGradient id="botGrad2" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#00c6ff"/>
+                                    <stop offset="1" stop-color="#0072ff"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3>SkillNestra AI 🤖</h3>
+                        <small><span class="online-indicator"></span> Online &amp; Ready</small>
+                    </div>
+                </div>
+                <button class="chat-close-btn" id="closeChatBtn" aria-label="Close Chat">✕</button>
+            </div>
+
+            <!-- Quick Prompts Chips -->
+            <div class="chat-quick-prompts">
+                <button class="prompt-chip" data-prompt="How do SkillCoins work?">🪙 SkillCoins</button>
+                <button class="prompt-chip" data-prompt="How to find a student mentor?">🎓 Find Mentor</button>
+                <button class="prompt-chip" data-prompt="What is Premium Membership?">👑 Premium</button>
+                <button class="prompt-chip" data-prompt="What skills can I learn?">📚 Skills</button>
+            </div>
+
+            <!-- Chat Messages Container -->
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="msg-avatar">🤖</div>
+                    <div class="msg-content">
+                        <p>Hi there! 👋 I'm <strong>SkillNestra AI</strong>. How can I help you learn skills, find student mentors, or earn SkillCoins today?</p>
+                        <span class="msg-time">Just now</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Typing Indicator -->
+            <div class="typing-indicator" id="typingIndicator" style="display: none;">
+                <div class="msg-avatar">🤖</div>
+                <div class="typing-dots">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+
+            <!-- Input Footer -->
+            <form class="chat-input-area" id="chatForm">
+                <input type="text" id="chatInput" placeholder="Ask SkillNestra AI..." autocomplete="off" required />
+                <button type="submit" id="sendBtn" aria-label="Send Message">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- VIDEO PLAYER MODAL POPUP -->
+    <div id="videoModal" class="help-modal-overlay" aria-hidden="true">
+        <div class="video-modal-card">
+            <button type="button" id="closeVideoModal" class="close-modal-x" aria-label="Close Video">✕</button>
+            <div class="video-container">
+                <video id="demoVideoPlayer" controls preload="auto" width="100%">
+                    <source src="video.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <div class="video-modal-info">
+                <h3>SkillNestra Platform Overview 🎬</h3>
+                <p>10,000 SkillCoins bonus on registration • Spend coins to learn • Gain coins when you teach</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript File -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

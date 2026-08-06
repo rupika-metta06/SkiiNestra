@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Internships | SkillNestra</title>
+    <meta name="description" content="Discover top student internships at Google, Microsoft, Meta, Amazon, Adobe, Spotify, Netflix, Uber, Salesforce, and Canva filtered by your needed skills.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark internships-page">
+
+    <!-- =================================================
+         TOP NAVIGATION BAR
+    ================================================= -->
+    <nav class="top-nav">
+        <a href="index.html" class="logo">
+            <span class="logo-mark">S</span>
+            <span>Skill<span>Nestra</span></span>
+        </a>
+
+        <div class="nav-right">
+            <button class="theme-btn" id="themeButton" type="button" aria-label="Change theme">
+                ☾
+            </button>
+            <a href="index.html" class="back-link">
+                ← Back to Home
+            </a>
+        </div>
+    </nav>
+
+    <!-- =================================================
+         INTERNSHIPS HERO & SEARCH SECTION
+    ================================================= -->
+    <main class="internships-main">
+        <section class="internships-hero">
+            <span class="small-tag">STUDENT CAREER OPPORTUNITIES</span>
+            <h1>Find Your Dream <span>Internship</span></h1>
+            <p>Explore top tech internships tailored to the skills you're learning. Connect directly with hiring teams from leading global companies.</p>
+
+            <!-- SEARCH BAR -->
+            <div class="internship-search-box">
+                <span class="search-icon">🔎</span>
+                <input type="text" id="internshipSearchInput" placeholder="Search internships by skill (e.g. Python, React, Figma, SQL, AWS)...">
+                <button type="button" id="clearSearchBtn" class="clear-btn">✕</button>
+            </div>
+
+            <!-- SKILL FILTER PILLS -->
+            <div class="skill-pills-container">
+                <button class="skill-pill active" data-filter="all">All Skills</button>
+                <button class="skill-pill" data-filter="python">Python & AI</button>
+                <button class="skill-pill" data-filter="web">Web Development</button>
+                <button class="skill-pill" data-filter="design">UI/UX Design</button>
+                <button class="skill-pill" data-filter="data">Data Science</button>
+                <button class="skill-pill" data-filter="mobile">Mobile Apps</button>
+                <button class="skill-pill" data-filter="cloud">Cloud & DevOps</button>
+                <button class="skill-pill" data-filter="security">Cybersecurity</button>
+            </div>
+        </section>
+
+        <!-- RESULTS COUNTER -->
+        <div class="results-header">
+            <h2 id="resultsCount">Showing 10 Active Internships</h2>
+            <span class="live-badge">🟢 Actively Hiring</span>
+        </div>
+
+        <!-- INTERNSHIP CARDS GRID -->
+        <div class="internships-grid" id="internshipsGrid">
+
+            <!-- 1. GOOGLE -->
+            <article class="internship-card" data-category="python" data-skills="python c++ data structures algorithms backend">
+                <div class="card-header">
+                    <div class="company-logo google-logo">G</div>
+                    <div class="company-info">
+                        <h3>Software Engineering Intern</h3>
+                        <p class="company-name">Google • Mountain View, CA (Hybrid)</p>
+                    </div>
+                    <span class="stipend-tag">$8,500 / mo</span>
+                </div>
+                <p class="role-desc">Work alongside world-class engineers on scalable distributed systems, algorithm optimization, and AI tools.</p>
+                <div class="skill-tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">C++</span>
+                    <span class="tag">Data Structures</span>
+                    <span class="tag">Algorithms</span>
+                </div>
+                <div class="card-footer">
+                    <span class="duration">📅 12 Weeks • Summer 2026</span>
+                    <button class="apply-btn" onclick="openApplyModal('Google', 'Software Engineering Intern')">Apply Now →</button>
+                </div>
+            </article>
+
+            <!-- 2. MICROSOFT -->
+            <article class="internship-card" data-category="web" data-skills="react node.js typescript azure javascript web development">
+                <div class="card-header">
+                    <div class="company-logo microsoft-logo">MS</div>
+                    <div class="company-info">
+                        <h3>Full Stack Developer Intern</h3>
+                        <p class="company-name">Microsoft • Redmond, WA (Remote)</p>
+                    </div>
+                    <span class="stipend-tag">$7,800 / mo</span>
+                </div>
+                <p class="role-desc">Build user-centric web applications and cloud integrations for Microsoft Teams and Azure developer tools.</p>
+                <div class="skill-tags">
+                    <span class="tag">React</span>
+                    <span class="tag">Node.js</span>
+                    <span class="tag">TypeScript</span>
+                    <span class="tag">Azure</span>
+                </div>
+                <div class="card-footer">
+                    <span class="duration">📅 10-12 Weeks • Flexible</span>
+                    <button class="apply-btn" onclick="openApplyModal('Microsoft', 'Full Stack Developer Intern')">Apply Now →</button>
+                </div>
+            </article>
+
+            <!-- 3. META -->
+            <article class="internship-card" data-category="python data" data-skills="python pytorch tensorflow deep learning machine learning ai">
+                <div class="card-header">
+                    <div class="company-logo meta-logo">M</div>
+                    <div class="company-info">
+                        <h3>AI & Machine Learning Intern</h3>
+                        <p class="company-name">Meta • Menlo Park, CA (On-site)</p>
+                    </div>
+                    <span class="stipend-tag">$9,000 / mo</span>
+                </div>
+                <p class="role-desc">Develop cutting-edge generative AI models and recommendation engines for Instagram and Meta AI infrastructure.</p>
+                <div class="skill-tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">PyTorch</span>
+                    <span class="tag">TensorFlow</span>
+                    <span class="tag">Deep Learning</span>
+                </div>
+                <div class="card-footer">
+                    <span class="duration">📅 12 Weeks • Summer 2026</span>
+                    <button class="apply-btn" onclick="openApplyModal('Meta', 'AI & Machine Learning Intern')">Apply Now →</button>
+                </div>
+            </article>
+
+            <!-- 4. ADOBE -->
+            <article class="internship-card" data-category="design" data-skills="figma ui/ux design prototyping user research wireframing ui ux">
+                <div class="card-header">
+                    <div class="company-logo adobe-logo">Ai</div>
+                    <div class="company-info">
+                        <h3>UI/UX Product Design Intern</h3>
+                        <p class="company-name">Adobe • San Jose, CA (Hybrid)</p>
+                    </div>
+                    <span class="stipend-tag">$7,200 / mo</span>
+                </div>
+                <p class="role-desc">Design intuitive interfaces, create interactive visual design systems, and craft next-gen user workflows for Creative Cloud.</p>
+                <div class="skill-tags">
+                    <span class="tag">Figma</span>
+                    <span class="tag">UI/UX Design</span>
+                    <span class="tag">Prototyping</span>
+                    <span class="tag">User Research</span>
+                </div>
+                <div class="card-footer">
+                    <span class="duration">📅 12 Weeks • Fall / Summer</span>
+                    <button class="apply-btn" onclick="openApplyModal('Adobe', 'UI/UX Product Design Intern')">Apply Now →</button>
+                </div>
+            </article>
+
+            <!-- 5. AMAZON -->
+            <article class="internship-card" data-category="cloud" data-skills="java aws sql distributed systems cloud backend database">
+                <div class="card-header">
+                    <div class="company-logo amazon-logo">AWS</div>
+                    <div class="company-info">
+                        <h3>Cloud & Backend Systems Intern</h3>
+                        <p class="company-name">Amazon • Seattle, WA (Hybrid)</p>
+                    </div>
+                    <span class="stipend-tag">$8,000 / mo</span>
+                </div>
+                <p class="role-desc">Architect high-concurrency microservices and database engines supporting AWS cloud computing platform.</p>
+                <div class="skill-tags">
+                    <span class="tag">Java</span>
+                    <span class="tag">AWS</span>
+                    <span class="tag">Distributed Systems</span>
+                    <span class="tag">SQL</span>
+                </div>
+                <div class="card-footer">
+                    <span class="duration">📅 12 Weeks • Summer 2026</span>
+                    <button class="apply-btn" onclick="openApplyModal('Amazon', 'Cloud & Backend Systems Intern')">Apply Now →</button>
+                </div>
+            </article>
+
+            <!-- 6. SPOTIFY -->
+            <article class="internship-card" data-category="mobile" data-skills="flutter react native swift kotlin ios android mobile apps">
+                <div class="card-header">
+                    <div class="company-logo spotify-logo">🎵</div>
+                    <div class="company-info">
+                        <h3>Mobile Application Engineer Intern</h3>
+                        <p class="company-name">Spotify • New York, NY (Remote)</p>
+                    </div>
+                    <span class="stipend-tag">$7,500 / mo</span>
+                </div>
+                <p class="role-desc">Create sleek, immersive mobile experiences and personalized audio streaming features for millions of iOS and Android users.</p>
+                <div class="skill-tags">
+                    <span class="tag">Flutter</span>
+                    <span class="tag">React Native</span>
+                    <span class="tag">Swift</span>
+                    <span class="tag">Kotlin</span>
+                </div>
+                <div class="card-footer">
+                    <span class="duration">📅 10 Weeks • Flexible</span>
+                    <button class="apply-btn" onclick="openApplyModal('Spotify', 'Mobile Application Engineer Intern')">Apply Now →</button>
+                </div>
+            </article>
+
+            <!-- 7. NETFLIX -->
+            <article class="internship-card" data-category="data" data-skills="sql python tableau data analytics visualization statistics">
+                <div class="card-header">
+                    <div class="company-logo netflix-logo">N</div>
+                    <div class="company-info">
+                        <h3>Data Science & Analytics Intern</h3>
+                        <p class="company-name">Netflix • Los Gatos, CA (Hybrid)</p>
+                    </div>
+                    <span class="stipend-tag">$8,200 / mo</span>
+                </div>
+                <p class="role-desc">Analyze viewer engagement metrics, build interactive analytical dashboards, and optimize content recommendations.</p>
+                <div class="skill-tags">
+                    <span class="tag">SQL</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">Tableau</span>
+                    <span class="tag">Data Analytics</span>
+                </div>
+                <div class="card-footer">
+                    <span class="duration">📅 12 Weeks • Summer 2026</span>
+                    <button class="apply-btn" onclick="openApplyModal('Netflix', 'Data Science & Analytics Intern')">Apply Now →</button>
+                </div>
+            </article>
+
+            <!-- 8. SALESFORCE -->
+            <article class="internship-card" data-category="security cloud" data-skills="network security linux python cryptography cybersecurity infrastructure">
+                <div class="card-header">
+                    <div class="company-logo salesforce-logo">SF</div>
+                    <div class="company-info">
+                        <h3>Cybersecurity & Infrastructure Intern</h3>
+                        <p class="company-name">Salesforce • San Francisco, CA (Remote)</p>
+                    </div>
+                    <span class="stipend-tag">$7,600 / mo</span>
+                </div>
+                <p class="role-desc">Work with enterprise security teams to monitor cloud infrastructure, run penetration testing, and strengthen zero-trust policies.</p>
+                <div class="skill-tags">
+                    <span class="tag">Cybersecurity</span>
+                    <span class="tag">Linux</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">Network Security</span>
+                </div>
+                <div class="card-footer">
+                    <span class="duration">📅 12 Weeks • Summer 2026</span>
+                    <button class="apply-btn" onclick="openApplyModal('Salesforce', 'Cybersecurity & Infrastructure Intern')">Apply Now →</button>
+                </div>
+            </article>
+
+            <!-- 9. UBER -->
+            <article class="internship-card" data-category="web" data-skills="html css javascript react tailwind frontend web development">
+                <div class="card-header">
+                    <div class="company-logo uber-logo">U</div>
+                    <div class="company-info">
+                        <h3>Frontend Web Engineer Intern</h3>
+                        <p class="company-name">Uber • Chicago, IL (Hybrid)</p>
+                    </div>
+                    <span class="stipend-tag">$7,900 / mo</span>
+                </div>
+                <p class="role-desc">Build real-time tracking web components, high-performance dashboards, and responsive web apps for drivers and dispatchers.</p>
+                <div class="skill-tags">
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">React</span>
+                    <span class="tag">HTML/CSS</span>
+                    <span class="tag">Tailwind</span>
+                </div>
+                <div class="card-footer">
+                    <span class="duration">📅 12 Weeks • Summer 2026</span>
+                    <button class="apply-btn" onclick="openApplyModal('Uber', 'Frontend Web Engineer Intern')">Apply Now →</button>
+                </div>
+            </article>
+
+            <!-- 10. CANVA -->
+            <article class="internship-card" data-category="design" data-skills="digital marketing seo content strategy analytics growth marketing">
+                <div class="card-header">
+                    <div class="company-logo canva-logo">C</div>
+                    <div class="company-info">
+                        <h3>Growth & Digital Marketing Intern</h3>
+                        <p class="company-name">Canva • Austin, TX (Remote)</p>
+                    </div>
+                    <span class="stipend-tag">$6,800 / mo</span>
+                </div>
+                <p class="role-desc">Execute creator growth campaigns, run A/B conversion experiments, and optimize SEO strategies for student audiences.</p>
+                <div class="skill-tags">
+                    <span class="tag">Digital Marketing</span>
+                    <span class="tag">SEO</span>
+                    <span class="tag">Content Strategy</span>
+                    <span class="tag">Analytics</span>
+                </div>
+                <div class="card-footer">
+                    <span class="duration">📅 10 Weeks • Flexible</span>
+                    <button class="apply-btn" onclick="openApplyModal('Canva', 'Growth & Digital Marketing Intern')">Apply Now →</button>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <!-- =================================================
+         APPLICATION CONFIRMATION MODAL POPUP
+    ================================================= -->
+    <div id="applyModal" class="help-modal-overlay" aria-hidden="true">
+        <div class="help-modal-card">
+            <div class="modal-badge-icon">🚀</div>
+            <h2 id="modalCompanyTitle">Application Sent!</h2>
+            <p class="modal-message" id="modalCompanyDesc">
+                Your SkillNestra profile and skills match have been sent directly to the hiring team.
+            </p>
+            <div class="modal-actions">
+                <button type="button" id="closeApplyModal" class="btn btn-primary">
+                    Awesome, thanks!
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback & Ratings | SkillNestra</title>
+    <meta name="description" content="Share your feedback, rate your peer mentorship experiences, and help us make SkillNestra better for all students.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark feedback-page">
+
+    <!-- TOP NAVIGATION BAR -->
+    <nav class="top-nav">
+        <a href="index.html" class="logo">
+            <span class="logo-mark">S</span>
+            <span>Skill<span>Nestra</span></span>
+        </a>
+
+        <div class="nav-right">
+            <button class="theme-btn" id="themeButton" type="button" aria-label="Change theme">
+                ☾
+            </button>
+            <a href="index.html" class="back-link">
+                ← Back to Home
+            </a>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTAINER -->
+    <main class="help-main">
+        <section class="help-hero">
+            <span class="small-tag">COMMUNITY FEEDBACK</span>
+            <h1>We Value Your <span>Feedback</span></h1>
+            <p>Tell us how your peer learning sessions are going! Your suggestions help us improve SkillNestra for students worldwide.</p>
+        </section>
+
+        <!-- FEEDBACK FORM CARD -->
+        <div class="help-card-container">
+            <form id="feedbackForm" class="help-form">
+                <input type="hidden" name="access_key" value="f465e33d-db49-4f62-88fe-802b73e5a298">
+                <input type="hidden" name="subject" value="New SkillNestra Student Feedback Submission">
+                <input type="hidden" name="from_name" value="SkillNestra Feedback Portal">
+                <input type="hidden" id="ratingValue" name="rating" value="5">
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="feedbackName">
+                            <span class="label-icon">👤</span> Full Name
+                        </label>
+                        <input type="text" id="feedbackName" name="name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="feedbackEmail">
+                            <span class="label-icon">✉️</span> Email Address
+                        </label>
+                        <input type="email" id="feedbackEmail" name="email" placeholder="name@example.com" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="feedbackCategory">
+                        <span class="label-icon">🏷️</span> Feedback Category
+                    </label>
+                    <select id="feedbackCategory" name="category" required style="width: 100%; padding: 14px 18px; border-radius: 12px; background: var(--section-bg); border: 1.5px solid var(--border); color: var(--text); font-family: 'Manrope', sans-serif; font-size: 15px; outline: none;">
+                        <option value="General Platform Experience">General Platform Experience</option>
+                        <option value="Mentorship & Session Quality">Mentorship & Session Quality</option>
+                        <option value="SkillCoins Economy System">SkillCoins Economy System</option>
+                        <option value="Feature Request">Feature Request</option>
+                        <option value="Bug Report">Bug Report</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <!-- Star Rating Selector -->
+                <div class="form-group">
+                    <label><span class="label-icon">⭐</span> Overall Rating</label>
+                    <div class="star-rating-box" style="display: flex; gap: 8px; font-size: 28px; cursor: pointer; color: var(--accent-yellow); margin-top: 4px;">
+                        <span class="star active" data-value="1">★</span>
+                        <span class="star active" data-value="2">★</span>
+                        <span class="star active" data-value="3">★</span>
+                        <span class="star active" data-value="4">★</span>
+                        <span class="star active" data-value="5">★</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="feedbackMessage">
+                        <span class="label-icon">💬</span> Your Comments & Suggestions
+                    </label>
+                    <textarea id="feedbackMessage" name="message" rows="5" placeholder="Share your experience, feature ideas, or suggestions..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary submit-help-btn">
+                    <span>Submit Feedback</span>
+                    <span class="btn-arrow">→</span>
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <!-- THANK YOU MODAL POPUP -->
+    <div id="feedbackModal" class="help-modal-overlay" aria-hidden="true">
+        <div class="help-modal-card">
+            <div class="modal-badge-icon">💖</div>
+            <h2>Thank You for Your Feedback!</h2>
+            <p class="modal-message">
+                Your feedback has been received. Thank you for helping us make SkillNestra better for every student!
+            </p>
+            <div class="modal-actions">
+                <button type="button" id="closeFeedbackModal" class="btn btn-primary">
+                    Done
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

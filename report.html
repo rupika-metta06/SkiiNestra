@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report a User | SkillNestra Trust & Safety</title>
+    <meta name="description" content="Report policy violations, inappropriate behavior, missed sessions, or fake mentor profiles to SkillNestra Trust & Safety team.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark report-page">
+
+    <!-- TOP NAVIGATION BAR -->
+    <nav class="top-nav">
+        <a href="index.html" class="logo">
+            <span class="logo-mark">S</span>
+            <span>Skill<span>Nestra</span></span>
+        </a>
+
+        <div class="nav-right">
+            <button class="theme-btn" id="themeButton" type="button" aria-label="Change theme">
+                ☾
+            </button>
+            <a href="index.html" class="back-link">
+                ← Back to Home
+            </a>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTAINER -->
+    <main class="help-main">
+        <section class="help-hero">
+            <span class="small-tag">TRUST & SAFETY PORTAL</span>
+            <h1>Report a <span>User or Incident</span></h1>
+            <p>SkillNestra takes student safety and community guidelines seriously. Please submit detailed information about any misconduct.</p>
+        </section>
+
+        <!-- REPORT FORM CARD -->
+        <div class="help-card-container">
+            <form id="reportForm" class="help-form">
+                <input type="hidden" name="access_key" value="f465e33d-db49-4f62-88fe-802b73e5a298">
+                <input type="hidden" name="subject" value="URGENT: SkillNestra Trust & Safety User Report">
+                <input type="hidden" name="from_name" value="SkillNestra Safety Portal">
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="reporterName">
+                            <span class="label-icon">👤</span> Your Full Name
+                        </label>
+                        <input type="text" id="reporterName" name="reporter_name" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reporterEmail">
+                            <span class="label-icon">✉️</span> Your Email Address
+                        </label>
+                        <input type="email" id="reporterEmail" name="email" placeholder="your.email@example.com" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="reportedUser">
+                            <span class="label-icon">⚠️</span> Reported User's Name / Username
+                        </label>
+                        <input type="text" id="reportedUser" name="reported_username" placeholder="e.g. John Doe / @johndoe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="violationType">
+                            <span class="label-icon">🚨</span> Violation Reason
+                        </label>
+                        <select id="violationType" name="violation_reason" required style="width: 100%; padding: 14px 18px; border-radius: 12px; background: var(--section-bg); border: 1.5px solid var(--border); color: var(--text); font-family: 'Manrope', sans-serif; font-size: 15px; outline: none;">
+                            <option value="Inappropriate Behavior / Language">Inappropriate Behavior / Language</option>
+                            <option value="Session No-Show / Missed Session">Session No-Show / Missed Session</option>
+                            <option value="Fake Profile or Spam">Fake Profile or Spam</option>
+                            <option value="SkillCoins Manipulation / Fraud">SkillCoins Manipulation / Fraud</option>
+                            <option value="Harassment or Unsolicited DMs">Harassment or Unsolicited DMs</option>
+                            <option value="Other Policy Violation">Other Policy Violation</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="reportDescription">
+                        <span class="label-icon">📝</span> Detailed Incident Description
+                    </label>
+                    <textarea id="reportDescription" name="message" rows="5" placeholder="Provide details regarding what happened, session date/time, and any relevant context..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="evidenceUrl">
+                        <span class="label-icon">🔗</span> Link to Screenshot / Evidence (Optional)
+                    </label>
+                    <input type="url" id="evidenceUrl" name="evidence_url" placeholder="https://imgur.com/example or drive link">
+                </div>
+
+                <button type="submit" class="btn btn-primary submit-help-btn" style="background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);">
+                    <span>Submit Report</span>
+                    <span class="btn-arrow">→</span>
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <!-- SAFETY MODAL POPUP -->
+    <div id="reportModal" class="help-modal-overlay" aria-hidden="true">
+        <div class="help-modal-card">
+            <div class="modal-badge-icon" style="background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);">🛡️</div>
+            <h2>Report Submitted</h2>
+            <p class="modal-message">
+                Our Trust & Safety team has received your report. We will investigate the incident and take appropriate action within 24 hours.
+            </p>
+            <div class="modal-actions">
+                <button type="button" id="closeReportModal" class="btn btn-primary">
+                    Understood
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

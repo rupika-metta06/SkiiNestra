@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>
+    Get Started | SkillNestra
+</title>
+
+<link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+>
+
+<link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+>
+
+<link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+</head><body class="dark"><!-- =================================================
+     TOP NAVIGATION
+================================================= --><nav class="top-nav"><a
+    href="index.html"
+    class="logo"
+>
+
+    <span class="logo-mark">
+        S
+    </span>
+
+    <span>
+        Skill<span>Nestra</span>
+    </span>
+
+</a>
+
+
+<div class="nav-right">
+
+    <button
+        class="theme-btn"
+        id="themeButton"
+        type="button"
+        aria-label="Change theme"
+    >
+        ☾
+    </button>
+
+
+    <a
+        href="index.html"
+        class="back-link"
+    >
+        ← Back to Home
+    </a>
+
+</div>
+
+</nav><!-- =================================================
+     MAIN SECTION
+================================================= --><main class="main-container"><!-- =================================================
+     STEP 1:
+     SELECT STUDENT OR RECRUITER
+================================================= --><section
+    class="screen active"
+    id="roleScreen"
+><div class="intro">
+
+    <span class="small-tag">
+        WELCOME TO SKILLNESTRA
+    </span>
+
+
+    <h1>
+
+        How would you like
+        to use <span>SkillNestra?</span>
+
+    </h1>
+
+
+    <p>
+
+        Learn and teach skills as a student,
+        or discover skilled students as a recruiter.
+
+    </p>
+
+</div>
+
+
+<div class="role-grid">
+
+
+    <!-- STUDENT -->
+
+    <button
+        class="role-card"
+        id="studentButton"
+        type="button"
+    >
+
+        <span class="role-icon">
+            🎓
+        </span>
+
+
+        <h2>
+            I am a Student
+        </h2>
+
+
+        <p>
+
+            Share what you know,
+            learn new skills and earn
+            SkillCoins.
+
+        </p>
+
+
+        <span class="choose">
+
+            Continue as Student
+
+            <b>
+                →
+            </b>
+
+        </span>
+
+    </button>
+
+
+
+    <!-- RECRUITER -->
+
+    <button
+        class="role-card recruiter-card"
+        id="recruiterButton"
+        type="button"
+    >
+
+        <span class="role-icon">
+            💼
+        </span>
+
+
+        <h2>
+            I am a Recruiter
+        </h2>
+
+
+        <p>
+
+            Search for talented students
+            based on the skills your
+            organization needs.
+
+        </p>
+
+
+        <span class="choose">
+
+            Find Skilled Students
+
+            <b>
+                →
+            </b>
+
+        </span>
+
+    </button>
+
+
+</div>
+
+</section><!-- =================================================
+     STEP 2:
+     STUDENT REGISTRATION
+================================================= --><section
+    class="screen"
+    id="studentScreen"
+><div class="form-layout">
+
+
+    <div class="form-copy">
+
+        <span class="small-tag">
+            STUDENT REGISTRATION
+        </span>
+
+        <br>
+        <h1>
+
+            Build your
+            <span>skill profile.</span>
+
+        </h1>
+        <br>
+
+
+        <p>
+
+            Tell us what you know and
+            what you want to learn.
+            You can change your skills
+            later from your profile.
+
+        </p>
+        <br>
+
+        <div class="coin-info">
+
+            <span>
+                🪙
+            </span>
+
+
+            <div>
+
+                <b>
+                    10,000 SkillCoins
+                </b>
+
+
+                <small>
+
+                    Your welcome reward
+                    after registration
+
+                </small>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+    <form
+        class="skill-form"
+        id="studentForm"
+    >
+
+
+        <div class="input-group">
+
+            <label
+                for="studentName"
+            >
+
+                Student Name
+
+            </label>
+
+
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Enter your full name"
+                required
+            >
+
+        </div>
+
+
+
+        <div class="input-group">
+
+            <label
+                for="collegeName"
+            >
+
+                College / School Name
+
+            </label>
+
+
+            <input
+                type="text"
+                id="collegeName"
+                placeholder="Enter your college or school"
+                required
+            >
+
+        </div>
+
+
+
+        <div class="input-group">
+
+            <label
+                for="skillsKnown"
+            >
+
+                Skills You Know
+
+            </label>
+
+
+            <textarea
+                id="skillsKnown"
+                placeholder="Example: Python, HTML, UI/UX Design"
+                required
+            ></textarea>
+
+
+            <small>
+
+                Separate multiple skills
+                using commas.
+
+            </small>
+
+        </div>
+
+
+
+        <div class="input-group">
+
+            <label
+                for="skillsWanted"
+            >
+
+                Skills You Want to Learn
+
+            </label>
+
+
+            <textarea
+                id="skillsWanted"
+                placeholder="Example: Java, React, Data Science"
+                required
+            ></textarea>
+
+
+            <small>
+
+                You can update these
+                skills later.
+
+            </small>
+
+        </div>
+
+
+
+        <div class="form-buttons">
+
+            <button
+                type="button"
+                class="secondary-button"
+                id="studentBack"
+            >
+
+                ← Back
+
+            </button>
+
+
+            <button
+                type="submit"
+                class="primary-button"
+            >
+
+                Create My Profile
+                <span>→</span>
+
+            </button>
+
+        </div>
+
+
+    </form>
+
+
+</div>
+
+</section><!-- =================================================
+     STEP 3:
+     STUDENT SUCCESS
+================================================= --><section
+    class="screen"
+    id="studentSuccess"
+><div class="success-card">
+
+
+    <div class="success-icon">
+
+        ✓
+
+    </div>
+
+
+    <span class="small-tag">
+
+        PROFILE CREATED
+
+    </span>
+
+
+    <h1>
+
+        Congratulations,
+        <span id="studentResultName">
+            Student
+        </span>!
+        🎉
+
+    </h1>
+
+
+    <p>
+
+        Your SkillNestra profile is ready.
+        You received your welcome reward
+        for joining the student skill
+        exchange community.
+
+    </p>
+
+
+    <div class="reward-box">
+
+
+        <span>
+            🪙
+        </span>
+
+
+        <div>
+
+            <small>
+
+                YOU HAVE EARNED
+
+            </small>
+
+
+            <strong>
+
+                10,000
+                <em>
+                    SkillCoins
+                </em>
+
+            </strong>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="profile-preview">
+
+
+        <div
+            class="profile-avatar"
+            id="profileInitial"
+        >
+
+            S
+
+        </div>
+
+
+        <div>
+
+            <b
+                id="profileName"
+            >
+
+                Student Name
+
+            </b>
+
+
+            <span
+                id="profileCollege"
+            >
+
+                College Name
+
+            </span>
+
+        </div>
+
+
+    </div>
+
+
+    <button
+        class="primary-button profile-button"
+        id="viewProfileButton"
+        type="button"
+    >
+
+        Check My Profile
+        <span>→</span>
+
+    </button>
+
+
+    <button
+        class="text-button"
+        id="homeButton"
+        type="button"
+    >
+
+        Return to Home
+
+    </button>
+
+
+</div>
+
+</section><!-- =================================================
+     STEP 4:
+     RECRUITER SKILL SEARCH
+================================================= --><section
+    class="screen"
+    id="recruiterScreen"
+><div class="recruiter-container">
+
+
+    <div class="intro recruiter-intro">
+
+        <span class="small-tag">
+
+            RECRUITER PORTAL
+
+        </span>
+
+
+        <h1>
+
+            Find students with
+            the <span>right skills.</span>
+
+        </h1>
+
+
+        <p>
+
+            Select the skills you need.
+            SkillNestra will show students
+            who have added those skills
+            to their profiles.
+
+        </p>
+
+    </div>
+
+
+
+    <div class="recruiter-search-box">
+
+
+        <label>
+
+            What skilled people do you need?
+
+        </label>
+
+
+        <div class="skill-options">
+
+
+            <button
+                type="button"
+                class="skill-option"
+                data-skill="Python"
+            >
+
+                Python
+
+            </button>
+
+
+            <button
+                type="button"
+                class="skill-option"
+                data-skill="Java"
+            >
+
+                Java
+
+            </button>
+
+
+            <button
+                type="button"
+                class="skill-option"
+                data-skill="JavaScript"
+            >
+
+                JavaScript
+
+            </button>
+
+
+            <button
+                type="button"
+                class="skill-option"
+                data-skill="Web Development"
+            >
+
+                Web Development
+
+            </button>
+
+
+            <button
+                type="button"
+                class="skill-option"
+                data-skill="AI & ML"
+            >
+
+                AI & ML
+
+            </button>
+
+
+            <button
+                type="button"
+                class="skill-option"
+                data-skill="Data Science"
+            >
+
+                Data Science
+
+            </button>
+
+
+            <button
+                type="button"
+                class="skill-option"
+                data-skill="UI/UX Design"
+            >
+
+                UI/UX Design
+
+            </button>
+
+
+            <button
+                type="button"
+                class="skill-option"
+                data-skill="Graphic Design"
+            >
+
+                Graphic Design
+
+            </button>
+
+
+            <button
+                type="button"
+                class="skill-option"
+                data-skill="Digital Marketing"
+            >
+
+                Digital Marketing
+
+            </button>
+
+
+            <button
+                type="button"
+                class="skill-option"
+                data-skill="Communication"
+            >
+
+                Communication
+
+            </button>
+
+
+        </div>
+
+
+        <button
+            class="primary-button search-students"
+            id="findStudentsButton"
+            type="button"
+        >
+
+            Find Matching Students
+            <span>🔎</span>
+
+        </button>
+
+
+        <button
+            class="text-button"
+            id="recruiterBack"
+            type="button"
+        >
+
+            ← Choose another role
+
+        </button>
+
+
+    </div>
+
+
+    <div
+        class="student-results"
+        id="studentResults"
+    >
+
+
+        <div class="results-heading">
+
+            <div>
+
+                <span>
+
+                    MATCHING STUDENTS
+
+                </span>
+
+
+                <h2>
+
+                    Students with your
+                    selected skills
+
+                </h2>
+
+            </div>
+
+
+            <strong
+                id="resultCount"
+            >
+
+                0 matches
+
+            </strong>
+
+        </div>
+
+
+        <div
+            class="student-card-grid"
+            id="studentCardGrid"
+        >
+
+        </div>
+
+
+    </div>
+
+
+</div>
+
+</section><!-- =================================================
+     STUDENT PROFILE PAGE
+================================================= --><section
+    class="screen"
+    id="profileScreen"
+><div class="profile-page">
+
+
+    <div class="profile-header">
+
+
+        
+
+
+        <div class="profile-main">
+
+
+            <div
+                class="large-avatar"
+                id="largeProfileInitial"
+            >
+
+                S
+
+            </div>
+
+
+            <div>
+
+                <span>
+
+                    STUDENT PROFILE
+
+                </span>
+
+
+                <h1
+                    id="largeProfileName"
+                >
+
+                    Student Name
+
+                </h1>
+
+
+                <p
+                    id="largeProfileCollege"
+                >
+
+                    College Name
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="coin-balance">
+
+            <small>
+
+                SKILLCOIN BALANCE
+
+            </small>
+
+
+            <strong>
+
+                🪙 10,000
+
+            </strong>
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="profile-details">
+
+
+        <article class="profile-detail-card">
+
+            <span>
+
+                SKILLS I CAN TEACH
+
+            </span>
+
+
+            <div
+                class="skill-tags"
+                id="profileKnownSkills"
+            >
+
+            </div>
+
+
+        </article>
+
+
+
+        <article class="profile-detail-card">
+
+            <span>
+
+                SKILLS I WANT TO LEARN
+
+            </span>
+
+
+            <div
+                class="skill-tags"
+                id="profileWantedSkills"
+            >
+
+            </div>
+
+
+        </article>
+
+
+    </div>
+
+
+    <div class="profile-message">
+
+        <span>
+
+            ✨
+
+        </span>
+
+
+        <div>
+
+            <b>
+
+                Your SkillNestra journey starts now!
+
+            </b>
+
+
+            <p>
+
+                Teach your skills to earn more
+                SkillCoins and spend your coins
+                to learn from other students.
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <a
+        href="index.html"
+        class="primary-button dashboard-link"
+    >
+
+        Explore SkillNestra
+        <span>→</span>
+
+    </a>
+
+
+</div>
+
+</section></main><script src="script.js"></script></body></html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | SkillNestra</title>
+    <meta name="description" content="Join SkillNestra and help build the future of student-to-student skill exchange and peer learning worldwide.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark careers-page">
+
+    <!-- TOP NAVIGATION BAR -->
+    <nav class="top-nav">
+        <a href="index.html" class="logo">
+            <span class="logo-mark">S</span>
+            <span>Skill<span>Nestra</span></span>
+        </a>
+
+        <div class="nav-right">
+            <button class="theme-btn" id="themeButton" type="button" aria-label="Change theme">
+                ☾
+            </button>
+            <a href="index.html" class="back-link">
+                ← Back to Home
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <main class="careers-main">
+        <section class="careers-hero">
+            <span class="small-tag">WE ARE HIRING</span>
+            <h1>Shape the Future of <span>Student Learning</span></h1>
+            <p>We're on a mission to democratize skill sharing for millions of students worldwide. Join our passionate, fast-growing team!</p>
+        </section>
+
+        <!-- COMPANY PERKS GRID -->
+        <section class="perks-section">
+            <h2 class="section-title">Why Work With Us?</h2>
+            <div class="perks-grid">
+                <div class="perk-card">
+                    <div class="perk-icon">🌍</div>
+                    <h3>Remote-First Culture</h3>
+                    <p>Work from anywhere in the world with flexible hours that suit your personal schedule.</p>
+                </div>
+
+                <div class="perk-card">
+                    <div class="perk-icon">📚</div>
+                    <h3>$2,000 Learning Budget</h3>
+                    <p>Annual stipend for books, courses, conferences, and personal skill mastery.</p>
+                </div>
+
+                <div class="perk-card">
+                    <div class="perk-icon">💎</div>
+                    <h3>Competitive Equity & SkillCoins</h3>
+                    <p>Generous stock options package plus monthly SkillCoin platform allowances.</p>
+                </div>
+
+                <div class="perk-card">
+                    <div class="perk-icon">⚡</div>
+                    <h3>Health & Wellness</h3>
+                    <p>Comprehensive health insurance coverage, gym memberships, and mental wellness days.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- OPEN POSITIONS SECTION -->
+        <section class="jobs-section">
+            <div class="jobs-header">
+                <h2>Open Positions</h2>
+                <div class="job-category-pills">
+                    <button class="job-pill active" data-job-cat="all">All Roles</button>
+                    <button class="job-pill" data-job-cat="engineering">Engineering</button>
+                    <button class="job-pill" data-job-cat="design">Design</button>
+                    <button class="job-pill" data-job-cat="community">Community</button>
+                    <button class="job-pill" data-job-cat="product">Product</button>
+                </div>
+            </div>
+
+            <div class="jobs-list" id="jobsList">
+
+                <!-- Job 1 -->
+                <div class="job-card" data-job-cat="engineering">
+                    <div class="job-info">
+                        <h3>Senior Full Stack Engineer</h3>
+                        <p class="job-meta">Engineering • Full-time • Remote (Global)</p>
+                        <p class="job-desc">Architect scalable Node.js microservices, real-time chat infrastructure, and interactive WebRTC session components.</p>
+                    </div>
+                    <button class="apply-job-btn" onclick="openJobModal('Senior Full Stack Engineer')">Apply Role →</button>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="job-card" data-job-cat="engineering">
+                    <div class="job-info">
+                        <h3>AI & Matching Algorithm Specialist</h3>
+                        <p class="job-meta">Engineering • Full-time • San Francisco / Remote</p>
+                        <p class="job-desc">Develop machine learning models to match student learners with the optimal peer mentors based on skills and availability.</p>
+                    </div>
+                    <button class="apply-job-btn" onclick="openJobModal('AI & Matching Algorithm Specialist')">Apply Role →</button>
+                </div>
+
+                <!-- Job 3 -->
+                <div class="job-card" data-job-cat="design">
+                    <div class="job-info">
+                        <h3>Lead UI/UX Product Designer</h3>
+                        <p class="job-meta">Design • Full-time • London / Remote</p>
+                        <p class="job-desc">Own the visual design system, craft glassmorphic mobile/web interfaces, and shape the end-to-end user experience.</p>
+                    </div>
+                    <button class="apply-job-btn" onclick="openJobModal('Lead UI/UX Product Designer')">Apply Role →</button>
+                </div>
+
+                <!-- Job 4 -->
+                <div class="job-card" data-job-cat="community">
+                    <div class="job-info">
+                        <h3>Global Community Growth Manager</h3>
+                        <p class="job-meta">Community • Full-time • Bengaluru / Remote</p>
+                        <p class="job-desc">Expand SkillNestra campus hubs, organize hackathons, and cultivate an active worldwide community of student mentors.</p>
+                    </div>
+                    <button class="apply-job-btn" onclick="openJobModal('Global Community Growth Manager')">Apply Role →</button>
+                </div>
+
+                <!-- Job 5 -->
+                <div class="job-card" data-job-cat="community">
+                    <div class="job-info">
+                        <h3>Student Campus Ambassador Coordinator</h3>
+                        <p class="job-meta">Community • Part-time • Global / Remote</p>
+                        <p class="job-desc">Empower university leaders across 100+ campuses to launch local skill exchange clubs and student meetups.</p>
+                    </div>
+                    <button class="apply-job-btn" onclick="openJobModal('Student Campus Ambassador Coordinator')">Apply Role →</button>
+                </div>
+
+                <!-- Job 6 -->
+                <div class="job-card" data-job-cat="product">
+                    <div class="job-info">
+                        <h3>Developer Relations & Product Advocate</h3>
+                        <p class="job-meta">Product • Full-time • Tokyo / Remote</p>
+                        <p class="job-desc">Build open-source APIs, developer tools, and create technical guides for student programmers joining the ecosystem.</p>
+                    </div>
+                    <button class="apply-job-btn" onclick="openJobModal('Developer Relations & Product Advocate')">Apply Role →</button>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- JOB APPLICATION MODAL -->
+    <div id="jobModal" class="help-modal-overlay" aria-hidden="true">
+        <div class="help-modal-card">
+            <div class="modal-badge-icon">💼</div>
+            <h2 id="jobRoleTitle">Apply for Position</h2>
+            <form id="jobApplyForm" style="display: flex; flex-direction: column; gap: 14px; text-align: left; margin-top: 16px;">
+                <div>
+                    <label style="font-size: 13px; font-weight: 600; color: var(--text);">Full Name</label>
+                    <input type="text" id="applicantName" placeholder="Your name" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--section-bg); color: var(--text);">
+                </div>
+                <div>
+                    <label style="font-size: 13px; font-weight: 600; color: var(--text);">Email Address</label>
+                    <input type="email" id="applicantEmail" placeholder="your.email@example.com" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--section-bg); color: var(--text);">
+                </div>
+                <div>
+                    <label style="font-size: 13px; font-weight: 600; color: var(--text);">Portfolio / LinkedIn Link</label>
+                    <input type="url" id="applicantLink" placeholder="https://linkedin.com/in/yourprofile" required style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--section-bg); color: var(--text);">
+                </div>
+                <button type="submit" class="btn btn-primary" style="margin-top: 10px;">Submit Application 🚀</button>
+                <button type="button" id="closeJobModal" style="background: transparent; border: none; color: var(--text-light); cursor: pointer; font-size: 13px; margin-top: 4px;">Cancel</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

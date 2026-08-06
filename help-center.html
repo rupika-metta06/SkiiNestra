@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Center | SkillNestra</title>
+    <meta name="description" content="SkillNestra Help Center - Contact our team for assistance, ask your doubts, or get help with learning and teaching skills.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark help-page">
+
+    <!-- =================================================
+         TOP NAVIGATION BAR
+    ================================================= -->
+    <nav class="top-nav">
+        <a href="index.html" class="logo">
+            <span class="logo-mark">S</span>
+            <span>Skill<span>Nestra</span></span>
+        </a>
+
+        <div class="nav-right">
+            <button class="theme-btn" id="themeButton" type="button" aria-label="Change theme">
+                ☾
+            </button>
+            <a href="index.html" class="back-link">
+                ← Back to Home
+            </a>
+        </div>
+    </nav>
+
+    <!-- =================================================
+         HELP CENTER MAIN CONTAINER
+    ================================================= -->
+    <main class="help-main">
+        <section class="help-hero">
+            <span class="small-tag">SKILLNESTRA SUPPORT</span>
+            <h1>How Can We <span>Help You?</span></h1>
+            <p>Fill out the form below with your details and doubt. Our dedicated support team is ready to assist you!</p>
+        </section>
+
+        <!-- HELP CENTER FORM CARD -->
+        <div class="help-card-container">
+            <form id="helpCenterForm" class="help-form" action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="f465e33d-db49-4f62-88fe-802b73e5a298">
+                <input type="hidden" name="subject" value="New SkillNestra Help Center Inquiry">
+                <input type="hidden" name="from_name" value="SkillNestra Support">
+
+                <div class="form-group">
+                    <label for="helpName">
+                        <span class="label-icon">👤</span> Full Name
+                    </label>
+                    <input type="text" id="helpName" name="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="helpEmail">
+                            <span class="label-icon">✉️</span> Email Address
+                        </label>
+                        <input type="email" id="helpEmail" name="email" placeholder="name@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="helpPhone">
+                            <span class="label-icon">📞</span> Phone Number
+                        </label>
+                        <input type="tel" id="helpPhone" name="phone" placeholder="+1 (555) 000-0000" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="helpDoubt">
+                        <span class="label-icon">❓</span> Your Doubt / Query
+                    </label>
+                    <textarea id="helpDoubt" name="message" rows="5" placeholder="Describe your question or doubt in detail..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary submit-help-btn">
+                    <span>Submit Query</span>
+                    <span class="btn-arrow">→</span>
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <!-- =================================================
+         NOTIFICATION MODAL POPUP
+    ================================================= -->
+    <div id="helpModal" class="help-modal-overlay" aria-hidden="true">
+        <div class="help-modal-card">
+            <div class="modal-badge-icon">✨</div>
+            <h2>Request Submitted!</h2>
+            <p class="modal-message">
+                The Team of SkillNestra will contact you soon through mail or phone number
+            </p>
+            <div class="modal-actions">
+                <button type="button" id="closeHelpModal" class="btn btn-primary">
+                    Got it, thanks!
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
